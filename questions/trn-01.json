@@ -1,0 +1,752 @@
+[
+  {
+    "id": "trn-001",
+    "type": "Transitions",
+    "sub": "contrast",
+    "passage": "Roughly two-thirds of an octopus's neurons are located not in its central brain but in its eight arms, allowing each arm to process touch and taste information and coordinate its own movements with considerable independence. _____ in most vertebrates, the neurons that coordinate movement are concentrated in the brain and spinal cord.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Similarly,",
+      "Likewise,",
+      "By contrast,",
+      "As a result,"
+    ],
+    "answer": "C",
+    "expl": "The vertebrate arrangement (centralized) is set against the octopus arrangement (distributed), so a contrast is needed. \"Similarly\" and \"Likewise\" claim the two are alike, which is the opposite of what the text says."
+  },
+  {
+    "id": "trn-002",
+    "type": "Transitions",
+    "sub": "concession",
+    "passage": "Many art historians argue that the popular image of Vincent van Gogh as an artist entirely ignored during his lifetime is exaggerated. _____ he sold very few paintings before his death in 1890. But his work was shown at exhibitions in Paris and Brussels, and in 1890 the critic Albert Aurier published an admiring essay about him.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Granted,",
+      "Indeed,",
+      "In fact,",
+      "Consequently,"
+    ],
+    "answer": "A",
+    "expl": "The low sales support the popular image the historians question, so the sentence concedes a point before \"But\" returns to the argument. \"Indeed\" and \"In fact\" would wrongly present the low sales as backing up the claim that the image is exaggerated."
+  },
+  {
+    "id": "trn-003",
+    "type": "Transitions",
+    "sub": "cause and effect",
+    "passage": "Arctic permafrost stores enormous quantities of organic carbon that has remained frozen for thousands of years. As temperatures rise and the ground thaws, microbes begin decomposing this material, releasing carbon dioxide and methane, both of which trap heat in the atmosphere. _____ thawing permafrost may accelerate the very warming that caused it to thaw.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Nevertheless,",
+      "Specifically,",
+      "Even so,",
+      "Thus,"
+    ],
+    "answer": "D",
+    "expl": "Releasing heat-trapping gases leads to the conclusion that thawing feeds further warming: a result. \"Specifically\" fails because the last sentence draws a consequence; it doesn't give details of the decomposition process."
+  },
+  {
+    "id": "trn-004",
+    "type": "Transitions",
+    "sub": "addition",
+    "passage": "Roman marine concrete, used in harbor structures more than 2,000 years ago, has proved remarkably durable. Researchers have found that seawater seeping through the material reacted with volcanic ash to grow interlocking minerals that reinforced the concrete over time. _____ studies have identified small white chunks of lime in Roman concrete that appear to have let cracks seal themselves when water entered them.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Instead,",
+      "Additionally,",
+      "In other words,",
+      "Conversely,"
+    ],
+    "answer": "B",
+    "expl": "The lime chunks are a second, separate reason the concrete lasts, added to the mineral growth. \"Instead\" wrongly suggests the lime finding replaces the seawater finding, but both hold."
+  },
+  {
+    "id": "trn-005",
+    "type": "Transitions",
+    "sub": "example",
+    "passage": "Behavioral economists have documented that people often value an object more highly simply because they own it, a tendency known as the endowment effect. _____ in classic experiments, participants who were given a coffee mug typically demanded about twice as much money to sell it as other participants were willing to pay to buy the same mug.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "In other words,",
+      "For example,",
+      "Nonetheless,",
+      "That is,"
+    ],
+    "answer": "B",
+    "expl": "The mug experiment is one specific case that shows the general tendency. \"In other words\" and \"That is\" would mean the experiment simply restates the definition, but it is evidence for the definition."
+  },
+  {
+    "id": "trn-006",
+    "type": "Transitions",
+    "sub": "restatement/clarification",
+    "passage": "American Sign Language is not a manual version of English. Its grammar differs substantially from that of English: it uses the space around the signer and the signer's facial expressions to mark grammatical relationships, and its word order follows its own rules. _____ ASL is a fully independent language rather than a code for representing a spoken one.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "For example,",
+      "Meanwhile,",
+      "In other words,",
+      "For instance,"
+    ],
+    "answer": "C",
+    "expl": "The final sentence restates the opening claim (ASL is not a manual English) in different words. \"For example\" fails because a broad claim about ASL's independence is not an instance of the grammatical details before it."
+  },
+  {
+    "id": "trn-007",
+    "type": "Transitions",
+    "sub": "similarity",
+    "passage": "Bats navigate and hunt in darkness by emitting high-pitched calls and interpreting the echoes that bounce back from objects around them. _____ toothed whales such as dolphins produce rapid clicks and use the returning echoes to locate prey in murky water, even though bats and toothed whales evolved this ability independently.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Likewise,",
+      "In addition,",
+      "Instead,",
+      "Furthermore,"
+    ],
+    "answer": "A",
+    "expl": "Dolphins doing the same thing as bats, by a separate evolutionary route, is a parallel. \"In addition\" and \"Furthermore\" would add another point about the same subject, but the sentence switches to a new animal to draw a comparison."
+  },
+  {
+    "id": "trn-008",
+    "type": "Transitions",
+    "sub": "sequence/time",
+    "passage": "Construction of the first transcontinental railroad in the United States proceeded from two directions at once. The Central Pacific Railroad laid track eastward from Sacramento, California, pushing through the granite of the Sierra Nevada. _____ the Union Pacific Railroad built westward across the Great Plains from Nebraska. The two lines finally met at Promontory Summit in Utah Territory in May 1869.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Afterward,",
+      "Consequently,",
+      "Subsequently,",
+      "Meanwhile,"
+    ],
+    "answer": "D",
+    "expl": "The opening sentence says both lines were built at the same time, so the Union Pacific work happened alongside the Central Pacific work. \"Afterward\" and \"Subsequently\" wrongly put the westward construction after the eastward construction."
+  },
+  {
+    "id": "trn-009",
+    "type": "Transitions",
+    "sub": "emphasis",
+    "passage": "City neighborhoods with little tree cover tend to be warmer than nearby neighborhoods with abundant shade. _____ on hot summer afternoons, the surface temperature of pavement and rooftops in some treeless districts can be more than 10°C higher than that of comparable surfaces in leafy districts of the same city.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "However,",
+      "Similarly,",
+      "In fact,",
+      "Even so,"
+    ],
+    "answer": "C",
+    "expl": "The second sentence strengthens the first by showing how large the difference can be. \"Similarly\" fails because the sentence makes the same point more forcefully; it doesn't describe a parallel case."
+  },
+  {
+    "id": "trn-010",
+    "type": "Transitions",
+    "sub": "specification",
+    "passage": "Astronomers classify stars by their spectra, the patterns of light they emit, and the standard system sorts most stars into a handful of lettered categories that correspond to surface temperature. _____ stars are assigned, from hottest to coolest, to the classes O, B, A, F, G, K, and M; the Sun belongs to class G.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Specifically,",
+      "Consequently,",
+      "Conversely,",
+      "Therefore,"
+    ],
+    "answer": "A",
+    "expl": "The second sentence names exactly what the \"handful of lettered categories\" are. \"Consequently\" and \"Therefore\" treat the list as a result, but it spells out the system just mentioned; nothing causes it."
+  },
+  {
+    "id": "trn-011",
+    "type": "Transitions",
+    "sub": "example",
+    "passage": "Architects who practice biomimicry look to living systems for solutions to design problems. _____ the Eastgate Centre, an office and shopping complex in Harare, Zimbabwe, uses a passive ventilation system inspired by the way termite mounds circulate air, allowing the building to stay cool while using far less energy than a conventionally air-conditioned building of similar size.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Similarly,",
+      "For instance,",
+      "Nevertheless,",
+      "Likewise,"
+    ],
+    "answer": "B",
+    "expl": "The Eastgate Centre is one case of biomimicry, the practice just described. \"Similarly\" and \"Likewise\" would set it beside a separate, comparable case, but it is an instance of the general claim."
+  },
+  {
+    "id": "trn-012",
+    "type": "Transitions",
+    "sub": "contrast",
+    "passage": "For centuries, some European naturalists believed that swallows and other birds that disappeared each autumn spent the winter hibernating in the mud at the bottoms of ponds. Careful observation eventually showed that these birds do not hibernate at all. _____ they migrate, often traveling thousands of kilometers to warmer regions before returning in spring.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Similarly,",
+      "For example,",
+      "In the same way,",
+      "Instead,"
+    ],
+    "answer": "D",
+    "expl": "Migration is what the birds do in place of the rejected idea, hibernation, so \"Instead\" fits. \"For example\" fails because migrating is not an instance of \"not hibernating\"; it is the alternative explanation."
+  },
+  {
+    "id": "trn-013",
+    "type": "Transitions",
+    "sub": "restatement/clarification",
+    "passage": "Economists stress that choices carry costs even when no money changes hands. A student who spends a free evening watching a film at home rather than working a paid shift at a café pays nothing for the film, yet the evening is not costless. _____ the student gives up the wages the shift would have provided, and that lost income is the evening's opportunity cost.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "That is,",
+      "Moreover,",
+      "Otherwise,",
+      "In addition,"
+    ],
+    "answer": "A",
+    "expl": "The last sentence explains what \"not costless\" means in this case. \"Moreover\" and \"In addition\" would add a new, separate point, but the lost wages are the cost already mentioned, now spelled out."
+  },
+  {
+    "id": "trn-014",
+    "type": "Transitions",
+    "sub": "cause and effect",
+    "passage": "During the 1920s, farmers on the southern Great Plains plowed up millions of acres of native grassland to plant wheat, removing the deep-rooted grasses that had held the soil in place. When severe drought struck in the early 1930s, the exposed topsoil dried to powder; _____ strong winds lifted it into enormous dust storms that swept across the region.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "nevertheless,",
+      "for instance,",
+      "consequently,",
+      "nonetheless,"
+    ],
+    "answer": "C",
+    "expl": "Dry, loose topsoil is what made it possible for wind to carry it off, a cause and its effect. \"Nevertheless\" and \"nonetheless\" signal an unexpected outcome, but dust storms are the expected result of powdery, exposed soil."
+  },
+  {
+    "id": "trn-015",
+    "type": "Transitions",
+    "sub": "specification",
+    "passage": "Ludwig van Beethoven's Ninth Symphony, first performed in Vienna in 1824, departed from symphonic convention in a striking way. _____ its final movement adds vocal soloists and a full chorus, who sing a setting of Friedrich Schiller's poem “Ode to Joy” in a genre that had traditionally been purely instrumental.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Consequently,",
+      "Previously,",
+      "As a result,",
+      "Specifically,"
+    ],
+    "answer": "D",
+    "expl": "The second sentence identifies exactly what the \"striking way\" was. \"Consequently\" and \"As a result\" would make the chorus an effect of the departure, when the chorus is the departure itself."
+  },
+  {
+    "id": "trn-016",
+    "type": "Transitions",
+    "sub": "similarity",
+    "passage": "Geologists studying the layered sediments at the bottoms of some lakes treat them as a natural calendar: each year deposits one light layer during summer and one dark layer during winter, so counting the pairs reveals the sediment's age. _____ dendrochronologists count the annual growth rings of trees to date wooden objects and to reconstruct past climates.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "In contrast,",
+      "In a similar way,",
+      "Afterward,",
+      "Conversely,"
+    ],
+    "answer": "B",
+    "expl": "Both fields date things by counting yearly layers, so the second method parallels the first. \"In contrast\" and \"Conversely\" are tempting because the passage moves to a different field, but what it describes there is the same counting logic."
+  },
+  {
+    "id": "trn-017",
+    "type": "Transitions",
+    "sub": "concession",
+    "passage": "Advocates of no-till farming, in which crops are planted without plowing the soil, point to its benefits for soil structure and erosion control. _____ the practice often requires heavier use of herbicides, since plowing is no longer available as a way to control weeds. Many farmers nonetheless judge that its long-term advantages outweigh this cost.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Admittedly,",
+      "Therefore,",
+      "Similarly,",
+      "Thus,"
+    ],
+    "answer": "A",
+    "expl": "The herbicide drawback is acknowledged before the last sentence returns to the practice's advantages, so it is a concession. \"Therefore\" and \"Thus\" fail because soil benefits don't cause higher herbicide use; dropping the plow does."
+  },
+  {
+    "id": "trn-018",
+    "type": "Transitions",
+    "sub": "sequence/time",
+    "passage": "In 1928 Alexander Fleming noticed that a mold contaminating one of his bacterial cultures had killed the bacteria around it. He published his observation but was unable to purify the active substance in useful quantities. _____ a team at the University of Oxford led by Howard Florey and Ernst Chain developed methods for producing penicillin in quantity, turning Fleming's discovery into a practical drug.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Previously,",
+      "Similarly,",
+      "Later,",
+      "Earlier,"
+    ],
+    "answer": "C",
+    "expl": "The Oxford team built on Fleming's work and solved the problem he could not, so their work came after his. \"Previously\" and \"Earlier\" reverse the order, putting the development of the drug before the discovery it depended on."
+  },
+  {
+    "id": "trn-019",
+    "type": "Transitions",
+    "sub": "addition",
+    "passage": "Green roofs, rooftops covered with soil and living plants, can lower a building's cooling costs by shading and insulating the structure beneath them. _____ they absorb rainwater that would otherwise run off into storm drains, easing pressure on city sewer systems during heavy storms.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Similarly,",
+      "Furthermore,",
+      "Conversely,",
+      "Likewise,"
+    ],
+    "answer": "B",
+    "expl": "Absorbing rainwater is a second benefit of green roofs, added to the first. \"Similarly\" and \"Likewise\" claim a parallel between two things, but both sentences describe the same roofs; the second simply adds another advantage."
+  },
+  {
+    "id": "trn-020",
+    "type": "Transitions",
+    "sub": "emphasis",
+    "passage": "Jupiter is by far the most massive planet in the solar system, a gas giant whose diameter is roughly eleven times that of Earth. _____ Jupiter contains more than twice the combined mass of all the other planets that orbit the Sun.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Granted,",
+      "Instead,",
+      "Admittedly,",
+      "Indeed,"
+    ],
+    "answer": "D",
+    "expl": "The second sentence backs up and intensifies \"by far the most massive.\" \"Granted\" and \"Admittedly\" introduce a point that cuts against the main claim, but this fact strongly supports it."
+  },
+  {
+    "id": "trn-021",
+    "type": "Transitions",
+    "sub": "cause and effect",
+    "passage": "People who inherit one copy of the sickle-cell gene variant are partially protected against severe malaria, while those who inherit two copies develop sickle-cell disease. In regions where malaria has long been widespread, carriers of a single copy have survived and had children at higher rates than noncarriers. _____ the variant remains far more common in these populations than in populations with little history of malaria.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "As a result,",
+      "By contrast,",
+      "For example,",
+      "Conversely,"
+    ],
+    "answer": "A",
+    "expl": "Carriers surviving and reproducing more explains why the variant stays common, a cause and its effect. \"By contrast\" and \"Conversely\" are tempting because the last sentence compares two populations, but its link to the sentence before it is causal."
+  },
+  {
+    "id": "trn-022",
+    "type": "Transitions",
+    "sub": "specification",
+    "passage": "Although most of Magna Carta's clauses dealt with particular grievances of English barons in 1215, a few expressed principles that later generations came to regard as foundational. _____ Clause 39 declared that no free man could be imprisoned or stripped of his rights except by the lawful judgment of his peers or by the law of the land.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Consequently,",
+      "Nonetheless,",
+      "In particular,",
+      "Accordingly,"
+    ],
+    "answer": "C",
+    "expl": "Clause 39 is singled out from the \"few\" foundational clauses just mentioned. \"Consequently\" and \"Accordingly\" would make the clause a result of later generations' views, but it was written in 1215 and is what those views were about."
+  },
+  {
+    "id": "trn-023",
+    "type": "Transitions",
+    "sub": "contrast",
+    "passage": "Diamond and graphite are both made entirely of carbon atoms. In diamond, each atom is bonded to four others in a rigid three-dimensional lattice, making diamond the hardest naturally occurring substance. _____ graphite's atoms are arranged in flat sheets that slide easily past one another, which is why graphite is soft enough to leave marks on paper as pencil “lead.”",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Nevertheless,",
+      "By contrast,",
+      "Likewise,",
+      "Nonetheless,"
+    ],
+    "answer": "B",
+    "expl": "The two structures are compared side by side and differ, which calls for a comparison-based contrast. \"Nevertheless\" and \"Nonetheless\" mean \"despite that,\" but graphite's sheets don't exist in spite of diamond's lattice; the two are simply different."
+  },
+  {
+    "id": "trn-024",
+    "type": "Transitions",
+    "sub": "example",
+    "passage": "Some novelists tell their stories through narrators whose accounts readers gradually learn to distrust. _____ in Kazuo Ishiguro's *The Remains of the Day* (1989), the English butler Stevens insists on the dignity of his long service to Lord Darlington, yet the details he lets slip reveal that he has avoided confronting both his employer's sympathy for Nazi Germany and his own feelings for a former colleague.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "In other words,",
+      "Consequently,",
+      "Put differently,",
+      "For example,"
+    ],
+    "answer": "D",
+    "expl": "Stevens is one specific instance of the general type of narrator just described. \"In other words\" and \"Put differently\" would mean the Ishiguro sentence restates the general claim, but it gives a concrete case."
+  },
+  {
+    "id": "trn-025",
+    "type": "Transitions",
+    "sub": "emphasis",
+    "passage": "Sea otters eat large numbers of sea urchins, which in turn graze on kelp. Where otters were hunted nearly to extinction along the North Pacific coast, urchin populations exploded and entire kelp forests were stripped bare. _____ the otters' influence on their ecosystem is so outsized that ecologists frequently cite them as a textbook example of a keystone species.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Indeed,",
+      "Granted,",
+      "Meanwhile,",
+      "To be sure,"
+    ],
+    "answer": "A",
+    "expl": "The final sentence reinforces the point that losing otters had dramatic effects. \"Granted\" and \"To be sure\" concede a point against the main idea, but calling otters a keystone species supports it."
+  },
+  {
+    "id": "trn-026",
+    "type": "Transitions",
+    "sub": "concession",
+    "passage": "In 2006 the International Astronomical Union reclassified Pluto as a dwarf planet, a decision many astronomers consider well justified. _____ Pluto shares several features with the eight planets: it orbits the Sun and is massive enough that its own gravity has pulled it into a round shape. Unlike them, however, it has not cleared its orbital neighborhood, sharing its region of the Kuiper belt with many other icy bodies.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Therefore,",
+      "To be sure,",
+      "In fact,",
+      "Consequently,"
+    ],
+    "answer": "B",
+    "expl": "Pluto's planet-like features count against the reclassification, so the sentence concedes them before \"however\" brings back the justification. \"In fact\" would present those features as support for the decision, which they are not."
+  },
+  {
+    "id": "trn-027",
+    "type": "Transitions",
+    "sub": "addition",
+    "passage": "The physical conditions of Elizabethan public playhouses such as the Globe shaped the plays written for them. Because these open-air theaters had no artificial lighting, performances took place in the afternoon, and night scenes had to be signaled through dialogue rather than darkness. _____ because the stages used little painted scenery, playwrights often had characters describe their surroundings aloud, establishing setting through language.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Instead,",
+      "That is,",
+      "Moreover,",
+      "Rather,"
+    ],
+    "answer": "C",
+    "expl": "The scenery point is a second, separate example of how playhouse conditions shaped the plays, added to the lighting point. \"That is\" would make the scenery sentence a restatement of the lighting sentence, but it describes a different limitation."
+  },
+  {
+    "id": "trn-028",
+    "type": "Transitions",
+    "sub": "restatement/clarification",
+    "passage": "In 1936 Alan Turing proved that no general procedure can determine, for every possible computer program and input, whether that program will eventually stop running or continue forever. _____ some questions about how programs behave cannot be answered by any algorithm, no matter how powerful the computer that runs it.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "For example,",
+      "Nevertheless,",
+      "For instance,",
+      "In other words,"
+    ],
+    "answer": "D",
+    "expl": "The second sentence restates Turing's result in broader, plainer terms. \"For example\" and \"For instance\" fail because the sentence is a general statement, not a particular case of the proof."
+  },
+  {
+    "id": "trn-029",
+    "type": "Transitions",
+    "sub": "sequence/time",
+    "passage": "The World Health Organization launched an intensified campaign to eradicate smallpox in 1967, relying on a strategy of quickly identifying outbreaks and vaccinating everyone around each case. The last naturally occurring case was recorded in Somalia in 1977. _____ in 1980, after surveillance confirmed that the disease had not reappeared, the World Health Assembly formally declared smallpox eradicated.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Subsequently,",
+      "Meanwhile,",
+      "Previously,",
+      "At the same time,"
+    ],
+    "answer": "A",
+    "expl": "The 1980 declaration followed the 1977 final case. \"Meanwhile\" and \"At the same time\" imply the two events happened together, but three years and a period of surveillance separated them."
+  },
+  {
+    "id": "trn-030",
+    "type": "Transitions",
+    "sub": "similarity",
+    "passage": "The painter Georges Seurat built his canvases from thousands of small dots of unmixed color, relying on the viewer's eye to blend them into continuous tones when the painting is seen from a distance. _____ a modern digital screen forms images from tiny points of red, green, and blue light that merge into a full range of colors at normal viewing distance.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "On the contrary,",
+      "Thereafter,",
+      "In much the same way,",
+      "Conversely,"
+    ],
+    "answer": "C",
+    "expl": "Both rely on the eye blending small separate points of color, so the screen parallels Seurat's technique. \"Thereafter\" is tempting because screens came later, but the passage compares how the two work and doesn't narrate events in order."
+  },
+  {
+    "id": "trn-031",
+    "type": "Transitions",
+    "sub": "concession",
+    "passage": "Some historians argue that Esperanto deserves more credit than its reputation as a failed project suggests. _____ the language, first published by L. L. Zamenhof in 1887, never became the universal second language its creator envisioned. Yet it has sustained an international community of speakers for well over a century, and some children have even been raised speaking it as a native language.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Indeed,",
+      "Instead,",
+      "In fact,",
+      "Admittedly,"
+    ],
+    "answer": "D",
+    "expl": "Esperanto's failure to become universal is a point against the historians' view, acknowledged before \"Yet\" returns to the argument. \"Indeed\" and \"In fact\" would treat that failure as support for giving Esperanto more credit."
+  },
+  {
+    "id": "trn-032",
+    "type": "Transitions",
+    "sub": "sequence/time",
+    "passage": "The United States completed the Panama Canal in 1914 after a decade of construction. _____ a French company led by Ferdinand de Lesseps, who had built the Suez Canal, had attempted to dig a canal across the isthmus in the 1880s, abandoning the effort after disease killed thousands of workers and the company went bankrupt.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Afterward,",
+      "Earlier,",
+      "Similarly,",
+      "Subsequently,"
+    ],
+    "answer": "B",
+    "expl": "The French attempt in the 1880s came before the American completion in 1914, and the past perfect \"had attempted\" confirms it. \"Afterward\" and \"Subsequently\" reverse the chronology."
+  },
+  {
+    "id": "trn-033",
+    "type": "Transitions",
+    "sub": "addition",
+    "passage": "Tardigrades, microscopic animals often called water bears, can survive conditions that would kill nearly any other organism. When their surroundings dry out, they can enter a dormant state in which their metabolism nearly stops, and in this state they have survived laboratory temperatures close to absolute zero. _____ experiments have shown that dormant tardigrades can withstand direct exposure to the vacuum of outer space.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "In addition,",
+      "However,",
+      "In other words,",
+      "Still,"
+    ],
+    "answer": "A",
+    "expl": "Surviving the vacuum of space is a further example of the extreme conditions tardigrades survive. \"In other words\" fails because surviving a vacuum is a new fact; it doesn't restate surviving cold."
+  },
+  {
+    "id": "trn-034",
+    "type": "Transitions",
+    "sub": "restatement/clarification",
+    "passage": "Economists distinguish between nominal wages, the number of dollars a worker is paid, and real wages, which measure what that pay can actually buy. Suppose a worker's salary stays fixed for a year while prices rise by about 5 percent. The worker's paycheck shows the same number of dollars, but those dollars now buy noticeably less than before. _____ the worker's nominal wage is unchanged, but the worker's real wage has declined.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "For example,",
+      "In other words,",
+      "For instance,",
+      "Nevertheless,"
+    ],
+    "answer": "B",
+    "expl": "The last sentence restates the situation just described in the economists' technical terms. \"For example\" and \"For instance\" fail because the example has already been given; this sentence translates it rather than offering a new case."
+  },
+  {
+    "id": "trn-035",
+    "type": "Transitions",
+    "sub": "contrast",
+    "passage": "In ordinary metals such as copper, electrical resistance decreases as the temperature falls but never disappears entirely, even very close to absolute zero. In a superconductor, _____ resistance drops abruptly to zero once the material is cooled below a certain critical temperature, allowing current to flow without any loss of energy.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "for example,",
+      "therefore,",
+      "however,",
+      "for instance,"
+    ],
+    "answer": "C",
+    "expl": "Superconductors behave differently from ordinary metals, where some resistance always remains. \"For example\" and \"for instance\" would make the superconductor a case of the ordinary-metal pattern, which it contradicts."
+  },
+  {
+    "id": "trn-036",
+    "type": "Transitions",
+    "sub": "cause and effect",
+    "passage": "The Moon takes exactly as long to rotate once on its axis as it does to complete one orbit around Earth, a condition astronomers call tidal locking; _____ observers on Earth always see essentially the same side of the Moon, and its far side was first photographed only in 1959, by a Soviet spacecraft.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "nonetheless,",
+      "in particular,",
+      "even so,",
+      "as a result,"
+    ],
+    "answer": "D",
+    "expl": "Matching rotation and orbit periods is why the same side always faces Earth: cause, then effect. \"In particular\" fails because seeing one face is a consequence of tidal locking, not a narrower detail singled out from it."
+  },
+  {
+    "id": "trn-037",
+    "type": "Transitions",
+    "sub": "example",
+    "passage": "Some products become more valuable to each user as more people use them, a phenomenon economists call a network effect. _____ a telephone is of little use to its owner if few other people have one, but it becomes increasingly useful as the number of people its owner can call grows.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "For instance,",
+      "Likewise,",
+      "Regardless,",
+      "Similarly,"
+    ],
+    "answer": "A",
+    "expl": "The telephone illustrates the general phenomenon just defined. \"Likewise\" and \"Similarly\" would imply the telephone is a separate parallel case, but it is an instance of the network effect itself."
+  },
+  {
+    "id": "trn-038",
+    "type": "Transitions",
+    "sub": "emphasis",
+    "passage": "Emily Dickinson, now regarded as one of the most important American poets, was scarcely known as a poet during her lifetime. _____ of the nearly 1,800 poems she wrote, fewer than a dozen were published before her death in 1886, most of them anonymously.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Admittedly,",
+      "In fact,",
+      "Similarly,",
+      "Granted,"
+    ],
+    "answer": "B",
+    "expl": "The tiny number of published poems strengthens the claim that she was scarcely known. \"Admittedly\" and \"Granted\" introduce something that cuts against the claim, but this fact supports it."
+  },
+  {
+    "id": "trn-039",
+    "type": "Transitions",
+    "sub": "similarity",
+    "passage": "After the Norman Conquest of 1066, French became the language of England's ruling class, and English absorbed thousands of French words, especially in areas such as law, government, and cooking. _____ Japanese adopted an enormous number of words from Chinese over many centuries, particularly in fields associated with learning, religion, and administration.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Consequently,",
+      "Instead,",
+      "Likewise,",
+      "Accordingly,"
+    ],
+    "answer": "C",
+    "expl": "Japanese borrowing from Chinese parallels English borrowing from French. \"Consequently\" and \"Accordingly\" would make the Norman Conquest a cause of Japanese borrowing, which makes no sense."
+  },
+  {
+    "id": "trn-040",
+    "type": "Transitions",
+    "sub": "specification",
+    "passage": "Human red blood cells can carry molecules called antigens on their surfaces, and the ABO blood group system classifies blood according to which of two such antigens, A and B, are present. _____ type A blood carries the A antigen, type B carries the B antigen, type AB carries both, and type O carries neither.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Consequently,",
+      "Afterward,",
+      "Therefore,",
+      "Specifically,"
+    ],
+    "answer": "D",
+    "expl": "The second sentence spells out exactly how the classification works for every type. \"Consequently\" and \"Therefore\" would present the four types as a result of the system, but they are the system described in detail."
+  },
+  {
+    "id": "trn-041",
+    "type": "Transitions",
+    "sub": "similarity",
+    "passage": "In several African populations, chimpanzees strip the leaves from twigs and insert the bare sticks into termite mounds to fish out the insects. _____ New Caledonian crows shape twigs and strips of leaf into hooked tools, which they use to pull insect larvae from holes in dead wood.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Specifically,",
+      "Similarly,",
+      "Conversely,",
+      "In particular,"
+    ],
+    "answer": "B",
+    "expl": "Crows shaping tools to extract insects parallels chimpanzees doing the same. \"Specifically\" and \"In particular\" would make the crows a detail of the chimpanzee behavior, but they are a different species."
+  },
+  {
+    "id": "trn-042",
+    "type": "Transitions",
+    "sub": "restatement/clarification",
+    "passage": "In an 1896 essay on the design of tall office buildings, the American architect Louis Sullivan declared that “form ever follows function.” _____ the outward shape of a building should be determined by the purposes the building is meant to serve.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "That is,",
+      "Moreover,",
+      "Nonetheless,",
+      "Furthermore,"
+    ],
+    "answer": "A",
+    "expl": "The second sentence explains what Sullivan's slogan means. \"Moreover\" and \"Furthermore\" would add a second idea, but the sentence paraphrases the one already quoted."
+  },
+  {
+    "id": "trn-043",
+    "type": "Transitions",
+    "sub": "emphasis",
+    "passage": "The Montreal Protocol, the 1987 agreement to phase out chemicals that deplete the ozone layer, is widely regarded as one of the most successful environmental treaties ever negotiated. _____ it has been ratified by every member state of the United Nations, and scientists project that the ozone layer will return to its 1980 condition over the coming decades.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Nevertheless,",
+      "Instead,",
+      "Indeed,",
+      "Even so,"
+    ],
+    "answer": "C",
+    "expl": "Universal ratification and the ozone layer's projected recovery reinforce the claim of success. \"Nevertheless\" and \"Even so\" set up a contrast, but these facts support the claim."
+  },
+  {
+    "id": "trn-044",
+    "type": "Transitions",
+    "sub": "sequence/time",
+    "passage": "Between 1508 and 1512, Michelangelo painted the ceiling of the Sistine Chapel in Rome, covering it with scenes from the Book of Genesis. _____ in 1536, he returned to the chapel to begin *The Last Judgment*, a vast fresco on the wall behind the altar that he completed in 1541.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Previously,",
+      "Similarly,",
+      "Beforehand,",
+      "Later,"
+    ],
+    "answer": "D",
+    "expl": "The 1536 return came after the 1508–1512 ceiling. \"Previously\" and \"Beforehand\" place it before the ceiling, which the dates rule out."
+  },
+  {
+    "id": "trn-045",
+    "type": "Transitions",
+    "sub": "specification",
+    "passage": "Hermann Ebbinghaus, a nineteenth-century German psychologist, studied memory using an unusual set of materials. _____ he memorized lists of nonsense syllables, meaningless combinations such as consonant-vowel-consonant strings, so that his prior knowledge of real words would not affect how quickly he learned and forgot them.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Specifically,",
+      "Consequently,",
+      "Conversely,",
+      "As a result,"
+    ],
+    "answer": "A",
+    "expl": "The second sentence says exactly what the \"unusual set of materials\" was. \"Consequently\" and \"As a result\" treat the syllables as an outcome of the study, but they are its materials."
+  },
+  {
+    "id": "trn-046",
+    "type": "Transitions",
+    "sub": "contrast",
+    "passage": "The Voynich manuscript, a book written in an unknown script, has been studied by cryptographers and linguists for more than a century. Radiocarbon testing has dated its vellum pages to the early 1400s, and researchers have catalogued its strange illustrations of plants and stars in great detail. _____ no one has convincingly deciphered a single passage of its text.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Therefore,",
+      "Nevertheless,",
+      "For example,",
+      "Accordingly,"
+    ],
+    "answer": "B",
+    "expl": "Despite a century of careful study, the text remains unread, an outcome that runs against expectation. \"Therefore\" and \"Accordingly\" would make the failure to decipher a result of the study, which is illogical."
+  },
+  {
+    "id": "trn-047",
+    "type": "Transitions",
+    "sub": "cause and effect",
+    "passage": "Dissolving salt in water lowers the temperature at which the water freezes. _____ highway crews spread salt on icy roads in winter: the salt dissolves into a thin film of meltwater and keeps it from refreezing until temperatures fall well below 0°C.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Nevertheless,",
+      "Similarly,",
+      "For this reason,",
+      "Even so,"
+    ],
+    "answer": "C",
+    "expl": "The freezing-point effect explains why crews salt roads. \"Nevertheless\" and \"Even so\" imply that salting roads happens despite that effect, when it happens because of it."
+  },
+  {
+    "id": "trn-048",
+    "type": "Transitions",
+    "sub": "addition",
+    "passage": "The overland trade routes known collectively as the Silk Road carried far more than silk. Merchants transported spices, glass, paper, and precious metals between China and the Mediterranean world. _____ the routes served as channels for ideas: Buddhism spread from India into Central Asia and China in part through monks and merchants traveling these roads.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Moreover,",
+      "Instead,",
+      "Thus,",
+      "Rather,"
+    ],
+    "answer": "A",
+    "expl": "Ideas are added to the goods the routes carried, extending the point that the Silk Road carried \"far more than silk.\" \"Instead\" and \"Rather\" wrongly suggest that ideas replaced goods, but the routes carried both."
+  },
+  {
+    "id": "trn-049",
+    "type": "Transitions",
+    "sub": "concession",
+    "passage": "Archaeopteryx, an animal that lived about 150 million years ago, was long celebrated as the “first bird.” Many paleontologists now consider that label misleading. _____ Archaeopteryx had feathered wings much like those of modern birds. But discoveries of numerous other feathered dinosaurs, many of them in China, have shown that feathers were widespread among its relatives, making Archaeopteryx one of many birdlike dinosaurs rather than a unique link.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "Consequently,",
+      "Granted,",
+      "Specifically,",
+      "Accordingly,"
+    ],
+    "answer": "B",
+    "expl": "The birdlike wings favor the \"first bird\" label, so the sentence concedes this before \"But\" restates the paleontologists' view. \"Specifically\" fails because the wings are a point against the label being misleading, not a detail of why it is misleading."
+  },
+  {
+    "id": "trn-050",
+    "type": "Transitions",
+    "sub": "example",
+    "passage": "In ranked-choice voting, voters rank candidates in order of preference; if no candidate wins a majority of first choices, the last-place candidate is eliminated and those ballots are transferred to their next choices, a process repeated until someone has a majority. Several US jurisdictions have adopted the system in recent years. _____ in 2018 Maine became the first state to use ranked-choice voting in statewide elections.",
+    "prompt": "Which choice completes the text with the most logical transition?",
+    "choices": [
+      "That is,",
+      "Even so,",
+      "In other words,",
+      "For example,"
+    ],
+    "answer": "D",
+    "expl": "Maine is one of the jurisdictions that adopted the system. \"That is\" and \"In other words\" would mean Maine restates \"several jurisdictions,\" but it is only one of them."
+  }
+]
