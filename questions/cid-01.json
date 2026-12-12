@@ -1,0 +1,752 @@
+[
+  {
+    "id": "cid-001",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Tardigrades, microscopic animals that can survive almost complete drying, were long thought to rely on trehalose, a sugar that many drought-tolerant organisms accumulate and that hardens into a glassy, protective solid as cells lose water. Yet when researchers measured trehalose in several tardigrade species, they found it at levels too low to account for the animals’ resilience. Instead, tardigrades produce a family of proteins found in no other animal group. These proteins lack a fixed shape in solution, but as water disappears they too form a glasslike matrix that appears to hold the cell’s other molecules in place. Inserting the genes for these proteins into yeast and bacteria made those organisms markedly more tolerant of drying.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Yeast and bacteria become more tolerant of drying when genes from tardigrades are inserted into them.",
+      "Tardigrades survive drying largely thanks to distinctive proteins of their own, not the sugar once credited.",
+      "Tardigrades survive drying chiefly because they store more trehalose than other drought-tolerant organisms do.",
+      "Proteins without a fixed shape protect most drought-tolerant organisms more effectively than sugars do."
+    ],
+    "answer": "B",
+    "expl": "The text turns from the old trehalose assumption to the finding that tardigrade-specific proteins do the work. The yeast-and-bacteria experiment is true but only supporting evidence; the trehalose choice restates the view the text rejects."
+  },
+  {
+    "id": "cid-002",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Popular accounts describe forests as linked by a “wood wide web”: underground fungal networks through which mature “mother trees” are said to send carbon and warning signals to their own seedlings. Fungi do form partnerships with tree roots, and in some experiments labeled carbon has moved from one tree to another. But a 2023 review of field studies concluded that such transfers are usually small, that it is often unclear whether the carbon traveled through fungal links rather than through the soil, and that evidence of trees preferentially aiding their offspring is scarce. The reviewers argued that the most striking claims have spread faster than the data supporting them.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "In some experiments, labeled carbon has been observed moving from one tree to a neighboring tree.",
+      "Field studies have shown that the underground fungal networks described in popular accounts of forests do not actually exist.",
+      "Fungi link tree roots, but the evidence falls short of popular claims that trees share resources through them.",
+      "Mature trees use fungal networks mainly to send carbon and warning signals to their own seedlings."
+    ],
+    "answer": "C",
+    "expl": "The turn is that popular claims outrun the evidence. The text concedes fungal links exist, so “networks do not exist” overshoots; the carbon-transfer choice is a conceded detail."
+  },
+  {
+    "id": "cid-003",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "Many migratory birds orient themselves using Earth’s magnetic field, but how they sense it has long puzzled biologists. One leading explanation centers on cryptochromes, light-sensitive proteins in the retina. When light strikes a cryptochrome, it can produce a pair of molecules with unpaired electrons whose behavior depends on the direction of a magnetic field, possibly letting a bird perceive the field as a pattern overlaid on its vision. Consistent with this idea, some songbirds orient poorly under certain kinds of light. Moreover, weak radio-frequency fields—which would disrupt such electron pairs but leave an ordinary iron-based compass unaffected—have been shown to disorient them.",
+    "prompt": "According to the text, why are the experiments with weak radio-frequency fields relevant to the cryptochrome explanation?",
+    "choices": [
+      "The fields reveal that birds detect magnetism through iron particles in their bodies rather than through vision.",
+      "The fields would disrupt the light-based process the explanation proposes, but not a simple compass.",
+      "The fields strengthen Earth’s magnetic field enough for birds to perceive it as a visual pattern.",
+      "The fields show that cryptochromes respond to radio waves only when no light is present."
+    ],
+    "answer": "B",
+    "expl": "Radio-frequency fields affect electron pairs but not an iron compass, so disorientation points to the cryptochrome mechanism. The iron-particle choice reverses that logic."
+  },
+  {
+    "id": "cid-004",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "An octopus has roughly 500 million neurons, a number comparable to that of a dog. Strikingly, about two-thirds of those neurons are located not in the central brain but in the animal’s eight arms. Each arm contains clusters of nerve cells that can coordinate local movements, such as reaching or bending, with relatively little direction from the brain. In experiments, arms severed from the body continued for a time to respond to touch and to grasp objects. Researchers therefore suggest that the central brain may issue general commands—“reach toward that”—while the arms work out many of the details on their own.",
+    "prompt": "According to the text, how do researchers think control of movement is divided in an octopus?",
+    "choices": [
+      "The brain directs every movement, but the arms store memories of past motions.",
+      "The arms decide where to move, and the brain then coordinates each motion in detail.",
+      "The brain sets broad goals, and the arms largely determine how to carry them out.",
+      "Each arm moves entirely on its own, without receiving any commands from the brain."
+    ],
+    "answer": "C",
+    "expl": "The last sentence: brain gives general commands, arms handle details. “Entirely on its own” overstates—the brain still issues commands."
+  },
+  {
+    "id": "cid-005",
+    "type": "Central Ideas and Details",
+    "sub": "character detail",
+    "passage": "The following text is from Jane Austen’s 1813 novel *Pride and Prejudice*.\nIt is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\nHowever little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters.",
+    "prompt": "Based on the text, how do the families of a neighborhood regard a wealthy single man who has just arrived there?",
+    "choices": [
+      "They see him as certain to marry one of their daughters, whatever his own wishes may be.",
+      "They hold off on forming expectations until they learn his own feelings and intentions.",
+      "They assume that he has moved to the area in order to avoid marriage.",
+      "They suspect that he has exaggerated his fortune in order to attract a wife."
+    ],
+    "answer": "A",
+    "expl": "His “feelings or views” are “little known,” yet the families already treat him as their daughters’ “rightful property.” The wait-and-see choice is the opposite of that."
+  },
+  {
+    "id": "cid-006",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Flowers typically carry a slight negative electric charge, while bumblebees, which build up charge as they fly, tend to be positively charged. Researchers have found that when a bee lands on a flower, the flower’s electric field changes and stays altered for a short time. In laboratory trials, bumblebees learned to tell artificial flowers apart by their electric fields alone, choosing those associated with a sugar reward. Because a recently visited flower’s field has been altered, the researchers propose that bees may use electric cues, along with color and scent, to avoid flowers whose nectar another bee has just collected.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Bumblebees rely on electric fields more heavily than on color or scent when choosing flowers.",
+      "Flowers become positively charged after a bee lands on them and remain so permanently.",
+      "Bumblebees tend to become positively charged as a result of building up charge while they fly between flowers.",
+      "Bumblebees can sense flowers’ electric fields and may use them, with other cues, to pick flowers."
+    ],
+    "answer": "D",
+    "expl": "The text shows bees detect floral fields and proposes they use them “along with color and scent.” Ranking electric cues above the others overreaches; the bee-charge choice is a narrow detail."
+  },
+  {
+    "id": "cid-007",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Reef-building corals depend on microscopic algae that live inside their tissue and supply most of the coral’s energy through photosynthesis; the algae also give many corals their color. When water temperatures stay unusually high for weeks, this partnership breaks down: the stressed algae produce harmful compounds, and the coral expels them, leaving its tissue transparent over a white skeleton. A bleached coral is not dead, and if temperatures fall soon enough it can take up algae again and recover. If the heat persists, however, the coral may starve.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Long periods of heat can make corals expel their algae, a bleaching they survive only if the heat ends soon.",
+      "Corals turn white because heat damages their skeletons, which then become visible through dead tissue.",
+      "The algae living inside coral tissue are responsible for giving many corals their distinctive colors.",
+      "Once a coral has bleached, it cannot recover, even if water temperatures later return to normal levels."
+    ],
+    "answer": "A",
+    "expl": "Bleaching is the heat-driven loss of algae, with recovery possible if heat ends soon. The color fact is a narrow detail; “can no longer recover” reverses the text."
+  },
+  {
+    "id": "cid-008",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "Along the Pacific coast of North America, sea otters were hunted nearly to extinction for their fur by the early twentieth century. In many places where otters disappeared, sea urchins—one of their main prey—multiplied and grazed kelp forests down to bare rock, creating so-called urchin barrens. Where otter populations have since recovered, urchin numbers have generally fallen and kelp has returned, along with the fish and invertebrates that shelter in it. Ecologists cite this pattern as a classic example of a keystone species: one whose effect on its ecosystem is far larger than its abundance alone would suggest.",
+    "prompt": "According to the text, what happened to kelp forests in many places where sea otters disappeared?",
+    "choices": [
+      "The kelp grew denser because fewer otters disturbed it.",
+      "Rising numbers of sea urchins ate away much of the kelp.",
+      "Hunters harvested the kelp along with the otters’ fur.",
+      "Fish moved in and began feeding on the remaining kelp."
+    ],
+    "answer": "B",
+    "expl": "Without otters, urchins multiplied and grazed kelp to bare rock. Denser kelp is the reverse of what the text describes."
+  },
+  {
+    "id": "cid-009",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "A team of biologists compared lizards of a single species living in Caribbean cities with those living in nearby forests. The city lizards, which spend much of their time on walls, fences, and smooth painted surfaces, had longer limbs and more of the adhesive scales on their toes that help them grip. To learn whether these differences simply reflected the conditions in which each lizard had grown up, the team raised the offspring of city and forest lizards under identical laboratory conditions. The young lizards still showed the differences seen in their parents, leading the team to conclude that the urban populations have likely undergone genetic change.",
+    "prompt": "Based on the text, what is true about the offspring raised in the laboratory?",
+    "choices": [
+      "The offspring of forest lizards developed city lizards’ traits after being placed on smooth surfaces.",
+      "The offspring of both groups grew longer limbs than either group of parents had possessed.",
+      "The offspring of each group kept their parents’ limb and toe differences despite identical rearing conditions.",
+      "The offspring of city lizards lost their longer limbs once they were removed from urban surfaces."
+    ],
+    "answer": "C",
+    "expl": "Identical rearing conditions, yet the differences persisted—hence the genetic conclusion. The “lost their longer limbs” choice is the outcome the experiment ruled out."
+  },
+  {
+    "id": "cid-010",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "When Alfred Wegener proposed in 1912 that the continents had once been joined and had since drifted apart, he assembled impressive evidence: matching coastlines, similar fossils on widely separated landmasses, and rock formations that lined up across oceans. Most geologists nonetheless rejected his idea, chiefly because he could not offer a convincing mechanism capable of moving continents across the solid ocean floor. Only in the 1950s and 1960s, when studies of the seafloor revealed that new crust forms at mid-ocean ridges and spreads outward, did such a mechanism emerge. Wegener’s central claim was then absorbed into the broader theory of plate tectonics.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Studies of the seafloor in the 1950s and 1960s found that new crust forms at mid-ocean ridges and spreads outward.",
+      "Wegener’s idea of drifting continents was rejected because his fossil and rock evidence proved to be unreliable.",
+      "Wegener’s well-supported idea of drifting continents was widely rejected until later research supplied a mechanism.",
+      "Geologists of the early twentieth century rejected every scientific theory that lacked a known mechanism."
+    ],
+    "answer": "C",
+    "expl": "The arc: strong evidence, rejection for lack of a mechanism, vindication once seafloor spreading supplied one. The text calls his evidence impressive, so “unreliable” reverses it; the seafloor fact is one step of the story."
+  },
+  {
+    "id": "cid-011",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "Most known exoplanets—planets orbiting stars other than the Sun—were found using the transit method. When a planet passes between its star and an observer, it blocks a small fraction of the star’s light, causing a slight, regular dip in brightness. The size of the dip reveals the planet’s size relative to its star, and the time between dips gives its orbital period. The method has a built-in limitation, however: a transit can be seen only if the planet’s orbit happens to be aligned nearly edge-on from our vantage point, so many planets that exist are never detected this way.",
+    "prompt": "According to the text, why does the transit method miss many planets that exist?",
+    "choices": [
+      "It detects a planet only if the planet’s star is close enough to be observed without dimming.",
+      "It detects a planet only if the planet completes its orbit within a short period of time.",
+      "It detects a planet only if the planet is large enough to block most of its star’s light.",
+      "It detects a planet only if the planet’s orbit carries it across its star as seen from Earth."
+    ],
+    "answer": "D",
+    "expl": "The stated limitation is orbital alignment: no edge-on orbit, no transit. Orbital period is real-world plausible but not the reason the text gives."
+  },
+  {
+    "id": "cid-012",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "After gray wolves were reintroduced to Yellowstone National Park in 1995, a widely shared account held that they had transformed the landscape: by making elk afraid to linger near streams, wolves supposedly allowed willow and aspen to regrow, which in turn stabilized riverbanks. Some studies did record regrowth of these trees. Other researchers, however, have found that elk did not clearly avoid areas where wolves were common, that human hunting and predators such as cougars and bears also reduced elk numbers, and that in many places the trees have not recovered at all. Their conclusion is that wolves have mattered, but as one influence among several rather than as the single cause of sweeping change.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Wolves have had no measurable effect on Yellowstone’s elk, willows, aspens, or streams since their return in 1995.",
+      "Elk began avoiding streams after 1995 out of fear of wolves, allowing trees to regrow throughout the park.",
+      "Cougars, bears, and human hunters have also contributed to the decline of Yellowstone’s elk population.",
+      "Wolves have influenced Yellowstone’s landscape, but as one factor among several rather than the sole driver of change."
+    ],
+    "answer": "D",
+    "expl": "Researchers conclude wolves “have mattered” but as one factor among several. “No measurable effect” overshoots that; the cougars-and-bears choice is supporting detail."
+  },
+  {
+    "id": "cid-013",
+    "type": "Central Ideas and Details",
+    "sub": "theme",
+    "passage": "The following text is from Charles Dickens’s 1859 novel *A Tale of Two Cities*. The narrator is describing the year 1775.\nIt was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair, we had everything before us, we had nothing before us, we were all going direct to Heaven, we were all going direct the other way—in short, the period was so far like the present period, that some of its noisiest authorities insisted on its being received, for good or for evil, in the superlative degree of comparison only.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "The era was one of steady progress, in which wisdom and belief gradually came to replace foolishness and doubt.",
+      "The era’s most prominent authorities agreed that everyone then living was headed toward a heavenly reward.",
+      "The era was full of contradictions, and, like the narrator’s present, its loudest voices described it only in extremes.",
+      "The era was far worse than the narrator’s own time, even though some of its authorities called it the best of times."
+    ],
+    "answer": "C",
+    "expl": "Each pair sets opposites side by side, and the “in short” clause says the period, like the present, was described only in superlatives. The text calls the eras alike, so “far worse” contradicts it."
+  },
+  {
+    "id": "cid-014",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "Naked mole-rats live in crowded underground burrows where oxygen can run low. In laboratory tests, they have survived for many minutes in an atmosphere with no oxygen at all—conditions that quickly kill a mouse. Researchers found that during oxygen deprivation, the animals’ tissues shift from breaking down glucose for energy to breaking down fructose. In most mammals, the pathway that uses glucose depends on an enzyme whose activity is inhibited when oxygen is scarce; the fructose pathway bypasses that step, allowing cells to keep producing some energy.",
+    "prompt": "According to the text, why does using fructose help naked mole-rats survive without oxygen?",
+    "choices": [
+      "Fructose is processed by a pathway that skips an enzyme step hindered by low oxygen.",
+      "Fructose helps naked mole-rats’ blood carry oxygen to tissues more efficiently than usual.",
+      "Fructose is stored in naked mole-rats’ tissues in much larger amounts than glucose is.",
+      "Fructose allows naked mole-rats’ cells to stop needing any energy while oxygen is low."
+    ],
+    "answer": "A",
+    "expl": "The fructose pathway “bypasses” the oxygen-sensitive enzyme step. The text says cells keep producing energy, so “stop needing any energy” is wrong."
+  },
+  {
+    "id": "cid-015",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "Monarch butterfly caterpillars feed only on milkweed plants, which contain bitter compounds called cardenolides that are toxic to many animals. Rather than being harmed, the caterpillars store these compounds in their bodies, and the toxins remain in the adult butterflies. A bird that eats a monarch often vomits soon afterward, and in studies, birds that had such an experience tended to avoid monarchs from then on. The butterflies’ bright orange and black wings, which are easy to recognize and remember, are thought to reinforce this lesson.",
+    "prompt": "Based on the text, what is true about birds that have eaten a monarch?",
+    "choices": [
+      "They often become sick and are then inclined to avoid monarchs.",
+      "They start feeding on milkweed plants instead of on the butterflies.",
+      "They begin avoiding all insects with orange or brightly colored wings.",
+      "They gradually build up a tolerance for the toxins in monarchs."
+    ],
+    "answer": "A",
+    "expl": "Birds that vomit after eating a monarch tend to avoid monarchs afterward. The text says nothing about avoiding all brightly colored insects—too broad."
+  },
+  {
+    "id": "cid-016",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Concrete inevitably develops small cracks, and water seeping into them can corrode the steel reinforcement inside, weakening structures over time. Some engineers are testing a self-repairing alternative: concrete mixed with dormant bacterial spores, which can survive for years in the material, together with a nutrient such as calcium lactate. When a crack lets in water, the spores become active, consume the nutrient, and produce limestone, which gradually seals the gap. Early trials suggest the method can close narrow cracks, though it is not yet clear whether its added cost will be justified by savings on maintenance.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Limestone produced by bacteria makes concrete stronger than it was before any cracks formed in the material.",
+      "Water that seeps into cracks in concrete can corrode the steel reinforcement and weaken a structure over time.",
+      "Engineers have shown that bacteria-containing concrete costs less over a structure’s lifetime than ordinary concrete.",
+      "Engineers are testing bacterial concrete that can seal small cracks, a promising idea whose economic value is still unclear."
+    ],
+    "answer": "D",
+    "expl": "The text presents the technique and ends on its unresolved cost question. Proven cost savings reverses that; the corrosion sentence is background."
+  },
+  {
+    "id": "cid-017",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Because modern birds use feathers to fly, it once seemed natural to assume that feathers evolved for flight. Fossil discoveries since the 1990s, many from northeastern China, have complicated that view. Numerous dinosaurs that could not fly—including some only distantly related to birds—bore filament-like or even branched feathers. Some were clearly too large or too short-armed to glide, and pigment structures preserved in certain fossils suggest striking color patterns. Many paleontologists now conclude that feathers first served purposes such as insulation and display and were only later put to use for flight.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Fossils indicate that every dinosaur species, including the largest, was covered in feathers of some kind.",
+      "Fossils suggest that feathers first arose for purposes other than flight and were adapted for flying only later.",
+      "Fossils from northeastern China have provided much of the recent evidence about dinosaurs that bore feathers.",
+      "Fossils confirm that feathers first arose to help small dinosaurs glide and were later refined for powered flight."
+    ],
+    "answer": "B",
+    "expl": "The turn: feathers came before flight, for insulation and display. The China choice is a detail; “every dinosaur species” goes far beyond “numerous.”"
+  },
+  {
+    "id": "cid-018",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "In a well-known study published in 2000, grocery shoppers who encountered a display of 24 jams were more likely to stop and look, but far less likely to buy, than shoppers who saw only 6. The finding helped popularize the idea of “choice overload”: that too many options can paralyze decision-making. Later research has painted a more complicated picture. A 2010 analysis combining dozens of experiments found that, on average, the number of options had virtually no effect on people’s satisfaction or willingness to choose. Overload appeared mainly under particular conditions, such as when options were hard to compare or when people lacked clear preferences.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "An influential finding that more options discourage choosing seems to hold only in certain conditions.",
+      "An influential study showed that people are generally more satisfied with their choices when given more options.",
+      "An influential finding that more options discourage choosing has been shown never to occur in later experiments.",
+      "An influential study found that a large jam display drew more shoppers to stop than a small display did."
+    ],
+    "answer": "A",
+    "expl": "Later work found no average effect, with overload appearing under specific conditions. “Never occur” ignores those conditions; the jam-display choice is a detail of the original study."
+  },
+  {
+    "id": "cid-019",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "On La Gomera, one of the Canary Islands, residents developed Silbo Gomero, a way of communicating by whistling. Rather than being a separate language, Silbo transposes Spanish into whistled form: speakers reproduce the patterns of spoken words, with vowels and consonants rendered as differences in pitch and as interruptions of the whistle. Because a whistle carries much farther than a shout, the system suited the island’s steep ravines, letting shepherds converse across distances of several kilometers. After its use declined in the twentieth century, Silbo was made a required subject in the island’s schools in 1999.",
+    "prompt": "According to the text, why was Silbo Gomero well suited to La Gomera?",
+    "choices": [
+      "A whistle was easier for the island’s schoolchildren to learn than spoken Spanish.",
+      "Whistles carry farther than shouts, so people could talk across the island’s deep ravines.",
+      "A whistle could be understood by islanders who spoke a language other than Spanish.",
+      "A whistle could be heard by shepherds without disturbing the animals they tended."
+    ],
+    "answer": "B",
+    "expl": "The text ties Silbo’s usefulness to whistles carrying across ravines. It stresses that Silbo transposes Spanish, so the other-language choice is wrong."
+  },
+  {
+    "id": "cid-020",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "For decades, public libraries charged small fines for overdue books, on the theory that the penalty encouraged patrons to return materials on time. In recent years, a number of library systems in the United States have eliminated these fines. Several have reported that the change did not lead to a significant increase in late returns; some even saw long-missing items come back. Libraries have also noted that fines had discouraged some lower-income patrons, often children, from using the library at all once their accounts were blocked, and that collecting small sums cost staff time.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Libraries that dropped overdue fines found that the fines had been the most effective way to get books returned.",
+      "Libraries that dropped overdue fines found that the fines had mostly kept children from using the library at all.",
+      "Libraries that dropped overdue fines have now been joined by nearly every public library in the United States.",
+      "Libraries that dropped overdue fines found them less necessary, and more costly to patrons and staff, than assumed."
+    ],
+    "answer": "D",
+    "expl": "Returns didn’t suffer, and fines had hidden costs—so they mattered less than assumed. The children point is one of those costs, stated too narrowly (and “mostly” overreaches)."
+  },
+  {
+    "id": "cid-021",
+    "type": "Central Ideas and Details",
+    "sub": "character detail",
+    "passage": "The following text is from Kate Chopin’s 1894 short story “The Story of an Hour.”\nKnowing that Mrs. Mallard was afflicted with a heart trouble, great care was taken to break to her as gently as possible the news of her husband’s death.\nIt was her sister Josephine who told her, in broken sentences; veiled hints that revealed in half concealing. Her husband’s friend Richards was there, too, near her. It was he who had been in the newspaper office when intelligence of the railroad disaster was received, with Brently Mallard’s name leading the list of “killed.” He had only taken the time to assure himself of its truth by a second telegram, and had hastened to forestall any less careful, less tender friend in bearing the sad message.",
+    "prompt": "Based on the text, how does Richards respond to the news of the railroad disaster?",
+    "choices": [
+      "He doubts the report and refuses to share it until it is printed in the newspaper.",
+      "He sends a less careful friend with the news so that he can comfort Josephine.",
+      "He tells Mrs. Mallard bluntly so that she will not be left waiting in uncertainty.",
+      "He confirms the report and then hurries to make sure the news is broken gently."
+    ],
+    "answer": "D",
+    "expl": "He confirms by “a second telegram” and hastens to “forestall any less careful, less tender friend.” He does confirm the news, but he doesn’t withhold it—he rushes to bring it."
+  },
+  {
+    "id": "cid-022",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "In a series of experiments, researchers asked some participants to assemble simple storage boxes from kits, while other participants received identical boxes already assembled. When asked how much they would pay for the boxes, those who had built their own offered substantially more. In another experiment, participants folded origami figures; they valued their own amateur creations nearly as highly as figures made by experts, which other participants considered far superior. The researchers called this the “IKEA effect.” Notably, the effect disappeared when participants started building a box but were not able to finish it.",
+    "prompt": "Based on the text, what is true about participants who started building a box but did not finish it?",
+    "choices": [
+      "They valued their unfinished boxes more highly than participants who completed their boxes.",
+      "They did not show the higher valuation found among participants who completed their boxes.",
+      "They valued their unfinished boxes about as highly as boxes that experts had assembled.",
+      "They offered to pay more for already assembled boxes than for any other boxes in the study."
+    ],
+    "answer": "B",
+    "expl": "The effect “disappeared” for those who couldn’t finish. The expert comparison comes from the origami experiment, not the unfinished-box condition."
+  },
+  {
+    "id": "cid-023",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "When a congested highway is widened, drivers at first enjoy faster trips. Transportation researchers have repeatedly found, however, that the relief rarely lasts. Shorter travel times lead people to make trips they would otherwise have skipped, to drive at rush hour instead of at other times, or to switch from transit to cars; over time, new development may also cluster along the improved road. One widely cited analysis of U.S. metropolitan areas found that vehicle miles traveled rose roughly in proportion to increases in highway lane-miles. This phenomenon, known as induced demand, suggests that adding road capacity alone is an unreliable cure for congestion.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Because added road capacity tends to generate more driving, cities should stop building or widening highways.",
+      "Because widened highways allow faster trips, drivers save significant time on their commutes for many years.",
+      "Because widened highways attract new development, homes and businesses tend to cluster along improved roads.",
+      "Because added road capacity generates more driving, widening highways seldom relieves congestion for long."
+    ],
+    "answer": "D",
+    "expl": "Induced demand means extra capacity fills up, so relief is temporary. The text calls capacity alone “unreliable,” not a reason to stop all building; development clustering is one mechanism, not the point."
+  },
+  {
+    "id": "cid-024",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Students preparing for exams often reread their notes and textbooks, a strategy that feels productive because the material becomes increasingly familiar. Research on learning suggests that this sense of familiarity can be misleading. In many experiments, students who spent part of their study time trying to recall information from memory—by answering practice questions or writing down what they remembered—retained considerably more a week later than students who spent the same time rereading. The effort of retrieval itself appears to strengthen memory, even when students fail to recall an answer and then look it up.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Recalling material from memory is a better way to study than rereading, even though rereading may feel more productive.",
+      "Rereading notes and textbooks makes course material feel increasingly familiar to students preparing for exams.",
+      "Rereading notes and textbooks should be avoided entirely by any students who want to remember material for a week.",
+      "Trying to recall material from memory helps students only when they succeed in remembering the correct answers."
+    ],
+    "answer": "A",
+    "expl": "Retrieval beats rereading despite rereading’s false sense of progress. The text says retrieval helps “even when students fail,” so the success-only choice reverses it."
+  },
+  {
+    "id": "cid-025",
+    "type": "Central Ideas and Details",
+    "sub": "character detail",
+    "passage": "In 1933, President Franklin D. Roosevelt asked Frances Perkins to serve as secretary of labor, a post that would make her the first woman in a U.S. presidential cabinet. Perkins did not simply accept. She presented Roosevelt with a list of policies she intended to pursue—among them unemployment insurance, a minimum wage, limits on working hours, the abolition of child labor, and old-age pensions—and made clear that she would take the job only if he supported these goals. Roosevelt agreed. Over the following twelve years, many items on her list became law, including through the Social Security Act of 1935.",
+    "prompt": "Based on the text, how did Perkins respond when Roosevelt offered her the position?",
+    "choices": [
+      "She declined at first, worried that a woman would face resistance in the cabinet.",
+      "She asked him to pass the Social Security Act before she would agree to serve.",
+      "She accepted immediately and then developed her policy goals after taking office.",
+      "She agreed to serve only if he would back a specific set of policy goals."
+    ],
+    "answer": "D",
+    "expl": "She made acceptance conditional on his support for her list. The Social Security Act passed later, in 1935, so it wasn’t a precondition."
+  },
+  {
+    "id": "cid-026",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Accounts of “tulip mania” in the Dutch Republic in the 1630s often describe a nation gripped by frenzy, in which people mortgaged their homes for single bulbs and the market’s collapse in 1637 ruined the economy. Historian Anne Goldgar, examining contracts and other archival records, found little support for that picture. Trading in costly bulbs was concentrated among a relatively small group of merchants and artisans, she could identify almost no one who was bankrupted by the crash, and the wider Dutch economy continued to prosper. Much of the familiar story, she argues, derives from moralizing pamphlets of the period and from later retellings that treated them as fact.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Archival research shows that trading in costly tulip bulbs was concentrated among merchants and artisans.",
+      "Archival research suggests tulip mania was far narrower and less damaging than the popular story claims.",
+      "Archival research confirms that tulip mania ruined the Dutch economy, as pamphlets of the period reported.",
+      "Archival research reveals that most famous financial crises were far less damaging than usually claimed."
+    ],
+    "answer": "B",
+    "expl": "Goldgar’s evidence overturns the frenzy-and-ruin story. The merchants-and-artisans point is one piece of evidence; generalizing to “most financial crises” goes beyond a text about one episode."
+  },
+  {
+    "id": "cid-027",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "The Library of Alexandria is often imagined as perishing in a single catastrophic blaze, most commonly blamed on Julius Caesar’s forces in 48 BCE. Ancient sources do report that a fire during Caesar’s campaign destroyed some books, though historians debate how many and where they were stored. What is clearer is that the library continued to function afterward and that its decline unfolded over centuries, both before and after that fire: royal support dwindled, scholars were driven out during political purges, and the city endured repeated wars. Rather than a sudden loss, many historians now describe a gradual erosion of the institution.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Historians disagree about how many of the library’s books burned and where those books were stored.",
+      "The library lost no books to fire, since ancient sources about Caesar’s campaign are unreliable.",
+      "The library’s end is better understood as a long, gradual decline than as the result of one destructive fire.",
+      "The library was destroyed in a single fire set by Julius Caesar’s forces during a military campaign in 48 BCE."
+    ],
+    "answer": "C",
+    "expl": "The turn rejects the single-blaze story for gradual erosion. The text grants that a fire did destroy some books, so “lost no books” overreaches; the debate over numbers is a side detail."
+  },
+  {
+    "id": "cid-028",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "A common story holds that before Christopher Columbus’s voyages, Europeans believed the Earth was flat. In fact, educated Europeans throughout the Middle Ages accepted that the Earth was a sphere, an idea inherited from ancient Greek thinkers and repeated in widely used medieval texts. The dispute over Columbus’s plan concerned not the Earth’s shape but its size: his critics argued, correctly, that he had greatly underestimated the distance westward to Asia. Historians have traced the flat-Earth myth largely to the nineteenth century, when it was spread by popular writings, including Washington Irving’s 1828 biography of Columbus.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "The belief that medieval Europeans thought the Earth flat is a later myth; educated people then knew it was round.",
+      "Columbus’s critics mistakenly believed the Earth was flat, but they correctly estimated the distance to Asia.",
+      "Columbus’s critics were wrong to doubt his estimate of how far Asia lay to the west of Europe.",
+      "Washington Irving’s 1828 biography of Columbus was among the most widely read books of the nineteenth century."
+    ],
+    "answer": "A",
+    "expl": "Medieval Europeans knew the Earth was round; the flat-Earth belief is a 19th-century myth. The text says the critics were right about the distance, reversing the “wrong to doubt” choice."
+  },
+  {
+    "id": "cid-029",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "The phrase “Silk Road” suggests a single highway along which caravans carried silk from China to Rome. The term itself, however, was coined only in 1877, by the German geographer Ferdinand von Richthofen, and the reality it describes was far messier. Goods moved along a shifting web of overland and sea routes, and few traders traveled the whole distance; instead, merchandise passed through many hands, changing owners at oasis towns and ports. Silk was only one commodity among many: horses, paper, glass, and spices also circulated through the network, as did ideas such as Buddhism.",
+    "prompt": "According to the text, how did goods typically travel across the Silk Road network?",
+    "choices": [
+      "They were carried the entire distance by caravans following a single established highway.",
+      "They moved only between China and Rome, which controlled the oasis towns along the way.",
+      "They traveled mainly by sea, because overland routes were too dangerous for most traders.",
+      "They changed hands many times instead of being carried the whole way by a single group."
+    ],
+    "answer": "D",
+    "expl": "Merchandise “passed through many hands,” and few traders went the whole distance. The single-highway choice is the misconception the text corrects."
+  },
+  {
+    "id": "cid-030",
+    "type": "Central Ideas and Details",
+    "sub": "theme",
+    "passage": "The following text is Emily Dickinson’s poem “‘Hope’ is the thing with feathers,” first published in 1891.\n“Hope” is the thing with feathers -\nThat perches in the soul -\nAnd sings the tune without the words -\nAnd never stops - at all -\nAnd sweetest - in the Gale - is heard -\nAnd sore must be the storm -\nThat could abash the little Bird\nThat kept so many warm -\nI’ve heard it in the chillest land -\nAnd on the strangest Sea -\nYet - never - in Extremity,\nIt asked a crumb - of Me.",
+    "prompt": "Which choice best states the main idea of the poem?",
+    "choices": [
+      "Hope is easily silenced once a person meets with severe hardship or distress.",
+      "Hope endures through the harshest trials while asking nothing of the one who holds it.",
+      "The speaker has traveled widely and heard birds singing in many unfamiliar places.",
+      "Hope is most valuable to those who repay it with gratitude and sacrifice."
+    ],
+    "answer": "B",
+    "expl": "Hope sings on in gales and cold, and “never” asks “a crumb.” The silenced-by-hardship choice reverses the second stanza; the travel choice reads the metaphor literally."
+  },
+  {
+    "id": "cid-031",
+    "type": "Central Ideas and Details",
+    "sub": "character detail",
+    "passage": "Mary Anning, who grew up in Lyme Regis on England’s southern coast, became one of the most skilled fossil collectors of the early nineteenth century. Her finds included the first ichthyosaur skeleton to be correctly identified and the first nearly complete plesiosaur skeleton. Leading geologists bought her specimens, visited her shop, and consulted her about the region’s geology. Yet as a woman she could not join the Geological Society of London, and the scientific papers describing her discoveries often omitted her name. Anning was aware of this: a visitor recorded her complaint that learned men had “sucked her brains” and published works based on her knowledge while she gained little from them.",
+    "prompt": "Based on the text, how did Anning feel about the way scientists treated her?",
+    "choices": [
+      "She was eager to stop collecting fossils so she could write papers herself.",
+      "She was indifferent to whether her name appeared in their scientific papers.",
+      "She resented that they profited from her expertise while giving her little credit.",
+      "She was grateful that they bought her specimens and visited her shop so often."
+    ],
+    "answer": "C",
+    "expl": "Her “sucked her brains” complaint shows resentment at uncredited use of her knowledge. The purchases and visits happened, but the text pairs them with her grievance, not gratitude."
+  },
+  {
+    "id": "cid-032",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "The first transcontinental railroad in the United States, completed in 1869, was built from two directions. The Central Pacific Railroad, working eastward from Sacramento, California, faced the steep granite of the Sierra Nevada. Struggling to recruit enough laborers, the company began hiring Chinese immigrants in 1865, and by the end of construction they made up the large majority of its workforce. These workers blasted tunnels and graded roadbeds through mountain terrain under dangerous conditions, yet they were paid less than white workers and were largely absent from the celebrated photographs taken when the two lines met in Utah.",
+    "prompt": "According to the text, why did the Central Pacific begin hiring Chinese immigrants?",
+    "choices": [
+      "The company hoped to finish its line before the other railroad did.",
+      "The company had difficulty finding enough workers for the project.",
+      "The company needed workers with prior experience digging tunnels.",
+      "The company was required by the government to diversify its workforce."
+    ],
+    "answer": "B",
+    "expl": "The text says the company was “struggling to recruit enough laborers.” Tunneling experience and a race with the other line are never given as reasons."
+  },
+  {
+    "id": "cid-033",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "For centuries, much of London’s sewage flowed directly into the River Thames, which was also a source of drinking water. In the unusually hot summer of 1858, the stench from the river became so overpowering that Parliament, whose building stood on the riverbank, could barely meet; the episode became known as the Great Stink. Within weeks, lawmakers approved funding for engineer Joseph Bazalgette’s ambitious plan to build sewers that would intercept waste and carry it away from the city center. The system, largely completed by the 1870s, sharply reduced cholera outbreaks—even though many at the time believed the disease spread through foul air rather than contaminated water.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "The building in which Parliament met during the 1850s was located directly on the bank of the River Thames.",
+      "Londoners of the 1850s built new sewers because they understood that cholera spread through contaminated water.",
+      "Joseph Bazalgette’s sewer system eliminated every waterborne disease in London by the end of the 1870s.",
+      "A crisis felt directly by lawmakers led to a sewer system that greatly improved London’s public health."
+    ],
+    "answer": "D",
+    "expl": "The smell reached Parliament, which funded sewers that cut cholera. Many then blamed foul air, so the “understood contaminated water” choice reverses the text."
+  },
+  {
+    "id": "cid-034",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "During World War II, the U.S. Marine Corps recruited Navajo speakers to transmit messages in a code based on their language. Navajo had no widely used written form at the time, its grammar and sounds were unfamiliar to most outsiders, and very few people who were not Navajo spoke it. The code talkers also devised substitute terms for military vocabulary—the Navajo word for “tortoise,” for instance, stood for a tank—along with an alphabet in which Navajo words represented English letters. Messages could be encoded, sent, and decoded in a fraction of the time that coding machines of the period required, and the code was never broken.",
+    "prompt": "According to the text, what made the Navajo language a strong basis for a military code?",
+    "choices": [
+      "It could be transmitted only by the coding machines of the time.",
+      "It already contained words for tanks and other military equipment.",
+      "Few outsiders could understand it, and it was rarely written down.",
+      "It was written in an alphabet that enemy forces could not read."
+    ],
+    "answer": "C",
+    "expl": "Unfamiliar sounds and grammar, few outside speakers, and no common written form made it hard to crack. Military terms were invented substitutes, not preexisting words."
+  },
+  {
+    "id": "cid-035",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "Katsushika Hokusai’s woodblock print *Under the Wave off Kanagawa*, published around 1831, is famous for its towering wave and the deep blue that dominates the image. Much of that blue came from Prussian blue, a synthetic pigment first made in Europe in the early 1700s that reached Japan through trade. Compared with the plant-based blues that Japanese printmakers had relied on, Prussian blue resisted fading better and could produce a wider range of tones, from pale sky to nearly black. Its arrival in affordable quantities in the late 1820s helped spark a vogue for prints dominated by blue, especially landscapes.",
+    "prompt": "According to the text, how did Prussian blue differ from the blues Japanese printmakers had used before?",
+    "choices": [
+      "It produced pale tones well but could not create dark ones.",
+      "It was cheaper to produce than any pigment made in Japan.",
+      "It resisted fading and could yield a broader range of shades.",
+      "It was made from plants that grew only in parts of Europe."
+    ],
+    "answer": "C",
+    "expl": "The comparison sentence names fading resistance and range of tones. The plant-based blues were the older Japanese ones; Prussian blue was synthetic."
+  },
+  {
+    "id": "cid-036",
+    "type": "Central Ideas and Details",
+    "sub": "character detail",
+    "passage": "In 1874, a group of painters frustrated by the official Paris Salon, which had repeatedly rejected their work, organized an independent exhibition. Among the works shown was Claude Monet’s *Impression, Sunrise*, a hazy view of the harbor at Le Havre rendered in loose, visible brushstrokes. Writing in the satirical journal *Le Charivari*, the critic Louis Leroy mocked the painting, joking that wallpaper in its earliest stage was more finished than this seascape. He titled his review “The Exhibition of the Impressionists.” The painters soon embraced the label he had meant as an insult.",
+    "prompt": "Based on the text, how did Louis Leroy regard *Impression, Sunrise*?",
+    "choices": [
+      "He found it so loosely painted that it seemed incomplete.",
+      "He believed the Salon had been wrong to reject it.",
+      "He thought it portrayed the harbor at Le Havre inaccurately.",
+      "He admired its visible brushstrokes as a bold innovation."
+    ],
+    "answer": "A",
+    "expl": "His wallpaper joke says the work looks less finished than a rough draft. He was mocking, not admiring—the painters, not Leroy, embraced the label."
+  },
+  {
+    "id": "cid-037",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Between 1940 and 1941, the painter Jacob Lawrence created a sequence of sixty small panels depicting the Great Migration, the movement of millions of Black Americans from the rural South to cities in the North. Each panel pairs an image with a brief caption written by Lawrence, and the panels are meant to be viewed in order, like the chapters of a book. Lawrence, whose own parents had taken part in the migration, drew on both family stories and research in a Harlem library’s collection of Black history. Rather than celebrating individual heroes, the series emphasizes shared experience: crowds at train stations, workers in mills, families in crowded apartments.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Lawrence’s series presents the Great Migration as a collective story, drawing on personal and historical sources.",
+      "Lawrence’s series focuses on his parents’ journey north, using their experiences to stand for the migration as a whole.",
+      "Lawrence’s series celebrates the individual leaders who guided Black Americans from the rural South to the North.",
+      "Lawrence’s series relies on research in a Harlem library to ensure that its depiction of the migration is accurate."
+    ],
+    "answer": "A",
+    "expl": "The text stresses sequence, captions, family and archival sources, and collective rather than heroic focus. “Individual leaders” reverses that; the library research is one source among two."
+  },
+  {
+    "id": "cid-038",
+    "type": "Central Ideas and Details",
+    "sub": "theme",
+    "passage": "The following text is Robert Frost’s 1923 poem “Nothing Gold Can Stay.”\nNature’s first green is gold,\nHer hardest hue to hold.\nHer early leaf’s a flower;\nBut only so an hour.\nThen leaf subsides to leaf.\nSo Eden sank to grief,\nSo dawn goes down to day.\nNothing gold can stay.",
+    "prompt": "Which choice best describes the overall theme of the text?",
+    "choices": [
+      "Grief comes only from losses that people bring upon themselves.",
+      "The earliest, most precious stage of anything is bound to be brief.",
+      "The colors of autumn leaves are more beautiful than those of spring.",
+      "Nature always restores whatever beauty it has lost over time."
+    ],
+    "answer": "B",
+    "expl": "First buds, Eden, and dawn all pass quickly from a golden first state—“Nothing gold can stay.” The “first green” is spring’s, so the autumn choice misreads the image."
+  },
+  {
+    "id": "cid-039",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Kintsugi is a Japanese technique for repairing broken ceramics with lacquer that is mixed with or dusted with powdered gold. Rather than disguising the damage, the repair highlights it, tracing each crack in a bright seam. The practice is often linked to an aesthetic sensibility that values imperfection and the marks left by time and use. From this perspective, a mended bowl is not a lesser version of the original but an object with a history, and the repair becomes part of what makes it beautiful.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Kintsugi makes repaired ceramic objects worth more money than they were worth before they broke.",
+      "Kintsugi uses lacquer mixed with or dusted with powdered gold to mend pieces of broken ceramics.",
+      "Kintsugi treats a ceramic object’s damage and repair as part of its beauty, not as flaws to hide.",
+      "Kintsugi restores a broken ceramic object so skillfully that its cracks can no longer be seen at all."
+    ],
+    "answer": "C",
+    "expl": "The point is that visible repair adds to beauty. Hiding cracks reverses it; the gold-lacquer method is a narrow detail; market value is never discussed."
+  },
+  {
+    "id": "cid-040",
+    "type": "Central Ideas and Details",
+    "sub": "character detail",
+    "passage": "In the introduction to *Mules and Men* (1935), her collection of African American folklore from the South, Zora Neale Hurston reflected on how her training changed her relationship to stories she had known since childhood in Eatonville, Florida. Growing up, she wrote, the folktales were so much a part of her that they fit her “like a tight chemise”: she could not see them clearly because she was wearing them. Only after leaving home for college and studying anthropology did she gain the distance to examine that familiar material—through what she called “the spy-glass of Anthropology.”",
+    "prompt": "Based on the text, how did Hurston view her childhood closeness to the folktales?",
+    "choices": [
+      "It made her more qualified than any other researcher to collect the tales accurately.",
+      "It led her to believe that anthropology would distort the meaning of the tales.",
+      "It was something she rejected once she began to study anthropology in college.",
+      "It was so close that it at first kept her from viewing the tales with perspective."
+    ],
+    "answer": "D",
+    "expl": "The chemise image means she was too close to see the tales; anthropology gave distance. Nothing suggests she rejected the tales—she went back to collect them."
+  },
+  {
+    "id": "cid-041",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "For centuries, the gleaming white marble of ancient Greek sculpture was celebrated as an ideal of classical purity, and Renaissance and Neoclassical artists imitated it. Yet close examination of many ancient statues has revealed traces of pigment, and ancient writers occasionally referred to painted sculpture. Using techniques such as ultraviolet light and X-ray fluorescence, researchers have reconstructed patterns showing that many statues once bore vivid colors: patterned garments, tinted skin, colored eyes and lips. The white appearance admired by later generations, in this view, largely reflects paint that wore away over two thousand years.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Evidence shows that all ancient art, from every culture of the Mediterranean world, was once brightly painted.",
+      "Evidence shows that Renaissance and Neoclassical artists modeled their sculptures on white ancient Greek statues.",
+      "Evidence shows many ancient Greek statues were once painted, overturning the image of them as purely white.",
+      "Evidence shows that ancient Greek sculptors deliberately left marble unpainted to achieve an ideal of classical purity."
+    ],
+    "answer": "C",
+    "expl": "Pigment traces reveal color on statues long thought white. The Renaissance imitation is background; “all ancient art” stretches far past Greek sculpture."
+  },
+  {
+    "id": "cid-042",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "The builders of Gothic cathedrals in twelfth- and thirteenth-century Europe sought soaring interiors filled with light. A tall stone vault, however, pushes outward on the walls that support it, and in earlier churches those walls had to be thick and pierced only by small windows to resist that force. Gothic builders addressed the problem with flying buttresses: external arches that carry part of the vault’s outward thrust across open space to massive piers standing apart from the building. Because the walls no longer bore the full load, they could be made thinner and opened up for large expanses of stained glass.",
+    "prompt": "According to the text, why could Gothic cathedrals have large windows?",
+    "choices": [
+      "Gothic builders thickened the walls so that they could resist the vaults’ outward force on their own.",
+      "Flying buttresses moved part of the vaults’ outward force to outside piers, easing the load on the walls.",
+      "Gothic builders made their vaults from lighter materials that no longer pushed outward against the walls.",
+      "Stained glass was strong enough to help support the vaults that rested on the cathedral walls."
+    ],
+    "answer": "B",
+    "expl": "Buttresses moved thrust to piers, so walls could be thinner and opened up. Thick walls were the earlier, small-window solution."
+  },
+  {
+    "id": "cid-043",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "Seven years after William Shakespeare’s death, two of his fellow actors, John Heminges and Henry Condell, gathered thirty-six of his plays into a single volume, published in 1623 and now known as the First Folio. About half of these plays had never before appeared in print, including *Macbeth*, *The Tempest*, and *Twelfth Night*. Without the Folio, those works might well have been lost, since playscripts at the time were working documents belonging to acting companies rather than texts prepared for readers. Heminges and Condell wrote that they had compiled the volume to keep the memory of their friend alive.",
+    "prompt": "According to the text, why might plays such as *Macbeth* have been lost if not for the First Folio?",
+    "choices": [
+      "They had never been printed, and scripts then generally belonged to acting companies, not readers.",
+      "Their original manuscripts had been destroyed in a fire at the theater where Shakespeare’s company performed.",
+      "Shakespeare had forbidden his fellow actors from publishing any of his plays while he was still alive.",
+      "Their acting companies had stopped performing them, so no one remembered the words seven years later."
+    ],
+    "answer": "A",
+    "expl": "Unpublished plays existed only as company working scripts, so they were at risk. The fire choice may sound familiar but appears nowhere in the text."
+  },
+  {
+    "id": "cid-044",
+    "type": "Central Ideas and Details",
+    "sub": "character detail",
+    "passage": "In 1843 Ada Lovelace published a translation of an Italian engineer’s article about Charles Babbage’s proposed Analytical Engine, adding notes of her own that were nearly three times as long as the article. Among them was a detailed method for calculating Bernoulli numbers on the machine, often described as the first published computer program. Lovelace also looked beyond calculation. She suggested that if the relationships among musical sounds could be expressed in the engine’s symbolic terms, the machine might compose elaborate pieces of music. At the same time, she cautioned that the engine had no power to originate anything; it could do only what it was instructed to do.",
+    "prompt": "Based on the text, how did Lovelace view the Analytical Engine’s potential?",
+    "choices": [
+      "She thought it could eventually think creatively, composing music without any instructions.",
+      "She thought its design was too complex for Babbage ever to succeed in building it.",
+      "She thought it could handle more than numbers but could not originate ideas on its own.",
+      "She thought it would be useful only for arithmetic, such as calculating Bernoulli numbers."
+    ],
+    "answer": "C",
+    "expl": "She imagined it composing music from symbolic rules yet said it could “originate” nothing. The creative-thinking choice ignores that caution."
+  },
+  {
+    "id": "cid-045",
+    "type": "Central Ideas and Details",
+    "sub": "character detail",
+    "passage": "Rachel Carson’s *Silent Spring* (1962) documented how widespread spraying of synthetic pesticides, especially DDT, was harming birds, fish, and other wildlife and could threaten human health. Carson, a marine biologist and celebrated nature writer, did not call for banning all pesticides; she argued for careful, limited use guided by research. Some chemical manufacturers nonetheless responded aggressively, funding publicity campaigns that portrayed her as an alarmist and warning that her ideas would leave crops defenseless against insects. A presidential science advisory committee that examined the issue in 1963 largely supported her conclusions.",
+    "prompt": "Based on the text, how did some chemical manufacturers respond to *Silent Spring*?",
+    "choices": [
+      "They tried to discredit Carson and said her ideas would leave crops exposed to pests.",
+      "They accused Carson of seeking a complete ban on all synthetic pesticides.",
+      "They asked a presidential committee to review her conclusions about wildlife.",
+      "They agreed to limit their use of DDT until further research could be conducted."
+    ],
+    "answer": "A",
+    "expl": "They cast her as alarmist and warned crops would be defenseless. The text never says they accused her of seeking a total ban, and notes she didn’t propose one."
+  },
+  {
+    "id": "cid-046",
+    "type": "Central Ideas and Details",
+    "sub": "theme",
+    "passage": "The following text is from Walt Whitman’s poem “I Hear America Singing,” from his collection *Leaves of Grass*.\nI hear America singing, the varied carols I hear,\nThose of mechanics, each one singing his as it should be blithe and strong,\nThe carpenter singing his as he measures his plank or beam,\nThe mason singing his as he makes ready for work, or leaves off work,\nThe boatman singing what belongs to him in his boat, the deckhand singing on the steamboat deck,\nThe shoemaker singing as he sits on his bench, the hatter singing as he stands,\nThe wood-cutter’s song, the ploughboy’s on his way in the morning, or at noon intermission or at sundown,\nThe delicious singing of the mother, or of the young wife at work, or of the girl sewing or washing,\nEach singing what belongs to him or her and to none else, . . .",
+    "prompt": "Which choice best states the main idea of the poem?",
+    "choices": [
+      "The speaker celebrates the many distinct songs of working Americans that together voice the nation.",
+      "The speaker suggests that Americans would be stronger if they all sang one shared song in unison.",
+      "The speaker admires the songs of carpenters and masons above the songs of all other workers.",
+      "The speaker laments that working Americans must sing in order to make their difficult labor bearable."
+    ],
+    "answer": "A",
+    "expl": "The “varied carols” of many workers, “each singing what belongs to him or her and to none else,” are what the speaker hears as America singing. The unison choice reverses that emphasis on distinct voices."
+  },
+  {
+    "id": "cid-047",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Because sign languages are produced with the hands rather than the voice, many people assume either that one sign language is used worldwide or that each is simply a visual code for the spoken language of its region. Neither assumption holds. Hundreds of distinct sign languages exist, each with its own vocabulary and grammar, and their family relationships often cut across spoken-language boundaries. American Sign Language, for example, is more closely related to French Sign Language than to British Sign Language—a legacy of the French teacher Laurent Clerc, who helped found the first permanent American school for deaf students in 1817—even though the United States and Britain share English.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Sign languages serve mainly as visual codes that allow deaf people to represent the spoken language of a region.",
+      "American Sign Language resembles French Sign Language more than it resembles British Sign Language.",
+      "Sign languages around the world descend from French Sign Language, which a teacher brought to America in 1817.",
+      "Sign languages are many separate languages whose histories don’t simply track nearby spoken ones."
+    ],
+    "answer": "D",
+    "expl": "The text refutes both assumptions: sign languages are distinct, and their lineages cross spoken-language lines. The ASL fact is the example, not the claim; “all descend from French” is far too broad."
+  },
+  {
+    "id": "cid-048",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "Governments and charities that give cash directly to poor households have often faced an objection: recipients, critics warn, will spend the money on alcohol and tobacco rather than on food, schooling, or health care. A review of nineteen studies of cash-transfer programs in Latin America, Africa, and Asia tested this concern. In almost every case, spending on such goods either did not change or declined among recipients relative to comparable households that received nothing. The authors suggest that some programs may have led recipients to regard the money as meant for family needs, and that reduced financial stress may lessen demand for such goods.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Research indicates that poor households receiving cash transfers spend nearly all of the money on schooling and health.",
+      "Research indicates that cash transfers do not increase spending on alcohol and tobacco, contrary to a common objection.",
+      "Research indicates that cash transfers reduce poverty more effectively than any other form of aid to poor households.",
+      "Research indicates that reduced financial stress may lower poor households’ demand for alcohol and tobacco products."
+    ],
+    "answer": "B",
+    "expl": "The review rebuts the alcohol-and-tobacco objection. Stress reduction is a suggested explanation, not the main finding; comparisons with other aid are never made."
+  },
+  {
+    "id": "cid-049",
+    "type": "Central Ideas and Details",
+    "sub": "main idea",
+    "passage": "It is often said that Johann Sebastian Bach was forgotten after his death in 1750 until Felix Mendelssohn rediscovered him with an 1829 performance of the *St. Matthew Passion* in Berlin. The reality is more nuanced. Bach’s large choral works were indeed rarely performed in the intervening decades, and public taste had shifted toward newer styles. But his keyboard music circulated in manuscript copies among professional musicians: Mozart studied Bach’s fugues in the 1780s, and the young Beethoven was known for playing *The Well-Tempered Clavier*. What Mendelssohn’s performance accomplished was to carry Bach’s music beyond this circle of specialists to a broad public.",
+    "prompt": "Which choice best states the main idea of the text?",
+    "choices": [
+      "Bach’s music stayed known among musicians, and Mendelssohn brought it to a wide audience rather than rediscovering it.",
+      "Bach’s choral works fell out of favor after his death because public taste in music had shifted toward newer styles.",
+      "Bach’s fugues were studied in the 1780s by Mozart, who encountered them in manuscript copies made by other musicians.",
+      "Bach’s music was entirely unknown until Mendelssohn found and performed the *St. Matthew Passion* in Berlin in 1829."
+    ],
+    "answer": "A",
+    "expl": "The turn: not forgotten, just confined to specialists until Mendelssohn popularized him. “Entirely unknown” is the myth being corrected; Mozart’s study is supporting evidence."
+  },
+  {
+    "id": "cid-050",
+    "type": "Central Ideas and Details",
+    "sub": "detail",
+    "passage": "The Venus flytrap catches insects with a pair of hinged lobes lined with sensitive trigger hairs. A single touch to one hair does not cause the trap to close. Closure occurs only if a second touch follows within roughly half a minute, a requirement that helps the plant avoid wasting energy on raindrops or bits of debris. Even after closing, the plant keeps counting: as a trapped insect struggles and brushes the hairs again and again, the trap seals more tightly, and after about five stimulations it begins producing digestive enzymes. A trap that closes on something lifeless, which does not move, eventually reopens.",
+    "prompt": "According to the text, why does the Venus flytrap require a second touch before closing?",
+    "choices": [
+      "The trigger hairs need time to recover after the first touch before they can signal the lobes to close.",
+      "The requirement makes the plant less likely to waste energy closing on things that are not prey.",
+      "The first touch starts the production of the digestive enzymes needed to break down trapped insects.",
+      "The second touch tells the trap to seal tightly enough to keep a struggling insect from escaping."
+    ],
+    "answer": "B",
+    "expl": "Two touches filter out raindrops and debris. Enzymes start after about five stimulations, and tight sealing comes after closure—both later steps."
+  }
+]

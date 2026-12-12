@@ -1,0 +1,752 @@
+[
+  {
+    "id": "ctc-001",
+    "type": "Cross-Text Connections",
+    "sub": "named respondent",
+    "passage": "Text 1\nAfter gray wolves were reintroduced to Yellowstone National Park in 1995, willow and aspen stands along some streams began to recover. Many ecologists attributed the recovery to a \"trophic cascade\": wolves, by preying on elk and making them wary, reduced elk browsing on young trees and allowed the trees to grow. The case has become a textbook illustration of how a top predator can reshape an entire ecosystem.\nText 2\nA team of ecologists measuring willows across the park confirms that some stands have grown markedly since the late 1990s. But the team notes that the growth is patchy and that elk numbers also fell because of hunting outside the park, harsh winters, and a rising bear population. In the team's view, wolves likely contributed to the willow rebound, but crediting wolves alone oversimplifies a process with several interacting causes.",
+    "prompt": "Based on the texts, how would the ecologists in Text 2 most likely respond to the explanation described in Text 1?",
+    "choices": [
+      "By rejecting the explanation on the grounds that willow and aspen stands have not actually recovered since wolves returned",
+      "By granting that wolves may have aided the recovery but arguing that the explanation overstates their role",
+      "By accepting the explanation for aspen stands while arguing that it does not apply to willow stands along streams",
+      "By arguing that harsh winters, rather than any change in the size of the elk population, account for the recovery"
+    ],
+    "answer": "B",
+    "expl": "Text 2 confirms the regrowth and says wolves \"likely contributed\" but that crediting them alone oversimplifies. The 'harsh winters' choice misreads Text 2: winters are listed as one reason elk numbers fell, not as an alternative to elk decline."
+  },
+  {
+    "id": "ctc-002",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nAround 13,000 years ago, North America lost mammoths, giant ground sloths, and dozens of other large mammal species. In the 1960s the paleoecologist Paul S. Martin proposed what became known as the overkill hypothesis: newly arrived human hunters, encountering animals with no experience of people, killed them faster than they could reproduce. The close timing of human arrival and the extinctions, Martin argued, was no coincidence.\nText 2\nThe extinctions coincided not only with the arrival of humans but also with abrupt swings between warming and cooling at the end of the last ice age, which transformed the grasslands that large grazers depended on. Yet climate alone cannot explain why these animals survived earlier, comparable climate swings but not this one. The combination of new hunters and a stressed habitat may well have been decisive.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to Martin's argument in Text 1 about the timing of the extinctions?",
+    "choices": [
+      "By dismissing the role of human hunters on the grounds that climate change by itself fully accounts for the extinctions",
+      "By questioning whether large mammal species actually disappeared from North America around 13,000 years ago",
+      "By agreeing that human arrival likely mattered while arguing that climate change also contributed to the extinctions",
+      "By claiming that earlier climate swings had already eliminated most large mammal species before humans arrived"
+    ],
+    "answer": "C",
+    "expl": "Text 2 adds a second coincident cause (climate) but says climate alone can't explain the losses and that hunters plus stressed habitat \"may well have been decisive.\" The 'climate fully accounts' choice is the overstatement trap; Text 2 explicitly denies it."
+  },
+  {
+    "id": "ctc-003",
+    "type": "Cross-Text Connections",
+    "sub": "agreement",
+    "passage": "Text 1\nSince the early 2000s, a number of studies have reported that bilingual children and adults outperform monolinguals on tasks that require ignoring distracting information. Researchers proposed that constantly managing two languages exercises the brain's control systems. Although not every study has found the effect, these results suggest that learning a second language offers cognitive benefits that extend well beyond communication.\nText 2\nLarge replication efforts involving thousands of participants have often failed to find any executive-control advantage for bilinguals, and some analyses suggest that early positive results were more likely to be published than null ones. None of this diminishes the value of speaking two languages, which opens access to other communities, literatures, and job markets. It simply means that the case for bilingual education should not rest on claims about enhanced mental control.",
+    "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+    "choices": [
+      "Managing two languages strengthens the brain's ability to ignore distracting information.",
+      "Some research on bilingualism has failed to find an advantage in ignoring distractions.",
+      "Studies finding no bilingual advantage have been published less often than studies finding one.",
+      "The case for bilingual education rests mainly on the cognitive benefits it provides."
+    ],
+    "answer": "B",
+    "expl": "Text 1 concedes \"not every study has found the effect\"; Text 2 cites replications that failed to find it. The publication-bias choice appears only in Text 2."
+  },
+  {
+    "id": "ctc-004",
+    "type": "Cross-Text Connections",
+    "sub": "respond to finding",
+    "passage": "Text 1\nIn a widely discussed study, researchers marked cleaner wrasse, small reef fish, with a colored spot visible only in a mirror. After seeing their reflections, many of the fish scraped the marked area against surfaces, as if trying to remove the spot. Because similar behavior in chimpanzees and elephants is taken as evidence of self-recognition, the researchers concluded that the fish, too, recognize themselves.\nText 2\nFew dispute that the fish scraped the marks; the behavior was documented carefully. What is contested is what the scraping shows. Cleaner wrasse spend their lives inspecting other fish for parasites, so a spot resembling a parasite may trigger a scraping response without any concept of \"self.\" The mirror test, on this view, may measure something narrower in fish than it does in apes.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the researchers' conclusion in Text 1?",
+    "choices": [
+      "By arguing that the researchers likely misreported how the fish behaved after they saw their reflections",
+      "By claiming that the mirror test is an invalid measure of self-recognition in all animals, including apes",
+      "By accepting the observations but proposing that the scraping may not reflect self-recognition",
+      "By proposing that cleaner wrasse recognize other fish more readily than they recognize themselves"
+    ],
+    "answer": "C",
+    "expl": "Text 2 grants the data (\"few dispute that the fish scraped\") and disputes the interpretation (parasite-removal reflex). The 'invalid in all animals' choice overreaches: Text 2 contrasts fish with apes, implying the test still works for apes."
+  },
+  {
+    "id": "ctc-005",
+    "type": "Cross-Text Connections",
+    "sub": "named respondent",
+    "passage": "Text 1\nIn 1893 the historian Frederick Jackson Turner argued that the American frontier, the moving line between settled land and \"free land\" to the west, had shaped the nation's character, fostering individualism and democracy. Since the 1890 census had declared that a frontier line no longer existed, Turner suggested that a formative chapter of American history had come to an end.\nText 2\nBeginning in the 1980s, historians associated with the \"New Western History,\" such as Patricia Nelson Limerick, challenged Turner's framework. They objected to describing the West as \"free land,\" noting that it was already inhabited by Native nations, and they treated the West not as a process that ended in 1890 but as a place whose conflicts over land, water, and race continued long afterward.",
+    "prompt": "Based on the texts, how would the New Western historians in Text 2 most likely respond to Turner's suggestion that a formative chapter of American history had ended?",
+    "choices": [
+      "They would dispute it, contending that the struggles that defined the West continued well after 1890.",
+      "They would accept it, since they also regard the 1890 census as marking the end of western history.",
+      "They would accept it but argue that Turner overlooked the frontier's influence on American democracy.",
+      "They would dispute it on the grounds that the frontier line did not disappear until the twentieth century."
+    ],
+    "answer": "A",
+    "expl": "The New Western historians reject the idea of the West as a process that \"ended in 1890\" and stress conflicts that \"continued long afterward.\" The twentieth-century choice is wrong because they reject the frontier-as-process framing itself, not the date it closed."
+  },
+  {
+    "id": "ctc-006",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nWhen photography spread in the mid-1800s, some critics predicted that painting would lose its purpose, since a camera could record a scene more faithfully than any brush. Art historians have often credited photography with pushing painters away from realistic depiction and toward the bold color and loose brushwork of Impressionism.\nText 2\nPhotography certainly gave painters something to react against. But the Impressionists' interest in light and fleeting effects also grew out of developments within painting itself, such as earlier traditions of open-air landscape painting and portable tubes of paint that made working outdoors practical. To treat Impressionism mainly as a reaction to the camera is to overlook these internal sources.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the view of art historians described in Text 1?",
+    "choices": [
+      "By rejecting the idea that the spread of photography in the 1800s had any real effect on how painters worked",
+      "By arguing that the Impressionists were actually trying to imitate the precision of photographs",
+      "By claiming that the critics were correct to predict that painting would lose its purpose",
+      "By granting that photography influenced painters but arguing that other factors also shaped Impressionism"
+    ],
+    "answer": "D",
+    "expl": "Text 2 opens by conceding photography's role (\"certainly gave painters something to react against\") and then adds internal causes. The 'no effect at all' choice ignores that concession."
+  },
+  {
+    "id": "ctc-007",
+    "type": "Cross-Text Connections",
+    "sub": "respond to finding",
+    "passage": "Text 1\nIn 1992 New Jersey raised its minimum wage while neighboring Pennsylvania did not. Economists David Card and Alan Krueger surveyed fast-food restaurants on both sides of the border and found no evidence that the increase reduced employment in New Jersey. The finding challenged the standard textbook prediction that raising the price of labor leads employers to hire fewer workers.\nText 2\nA moderate increase in the minimum wage may well have little effect on employment in one industry over a short period. Such results, however, cannot simply be extended to much larger increases or to longer time spans, during which employers have more opportunity to replace workers with machines or to reduce hiring gradually.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to Card and Krueger's finding?",
+    "choices": [
+      "By suggesting that the finding may be valid but cannot be generalized to larger or longer increases",
+      "By arguing that the finding is flawed because fast-food restaurants do not represent the broader labor market",
+      "By asserting that the textbook prediction applies only to short periods following a minimum wage increase",
+      "By concluding that the finding confirms that increases in the minimum wage never reduce employment"
+    ],
+    "answer": "A",
+    "expl": "Text 2 accepts that a moderate, short-run increase \"may well have little effect\" but limits its scope. The 'short periods' choice reverses Text 2, which says employment effects are more likely over longer spans."
+  },
+  {
+    "id": "ctc-008",
+    "type": "Cross-Text Connections",
+    "sub": "agreement",
+    "passage": "Text 1\nAnthropologist Robin Dunbar observed that among primates, the size of the neocortex relative to the rest of the brain predicts the typical size of a species' social group. Extrapolating to humans, he estimated that people can maintain stable relationships with roughly 150 individuals, a figure he found echoed in the sizes of hunter-gatherer clans and military units.\nText 2\nA recent statistical reanalysis applied several modern methods to the primate data and obtained estimates for humans ranging from fewer than 10 to more than 500, a range too wide to support any single number. Even so, the reanalysis does not deny that people's capacity for close relationships is limited; the question is whether brain anatomy pins that limit to a specific value.",
+    "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+    "choices": [
+      "The relative size of the neocortex reliably predicts the size of human social groups.",
+      "There is some limit on the number of stable relationships a person can maintain.",
+      "Military units were organized to reflect the limits of human social cognition.",
+      "Modern statistical methods produce more precise estimates than older methods."
+    ],
+    "answer": "B",
+    "expl": "Dunbar's 150 is itself a limit, and Text 2 says the reanalysis \"does not deny\" that capacity is limited. The neocortex choice is exactly what Text 2 doubts."
+  },
+  {
+    "id": "ctc-009",
+    "type": "Cross-Text Connections",
+    "sub": "text 1 on text 2",
+    "passage": "Text 1\nWhen Alfred Wegener proposed in 1912 that the continents had once been joined and had slowly drifted apart, he assembled impressive evidence: matching fossils and rock formations on opposite sides of the Atlantic and the jigsaw fit of South America and Africa. Most geologists nonetheless rejected the idea for decades, largely because Wegener could not identify a force strong enough to move continents. Their resistance, though later proved wrong, was not unreasonable.\nText 2\nThe rejection of continental drift is often told as a cautionary tale about scientific conservatism: experts clung to familiar ideas and ignored compelling evidence until seafloor data in the 1960s forced them to change their minds. The story is a reminder that established scientists can be the greatest obstacle to new ideas.",
+    "prompt": "Based on the texts, what would the author of Text 1 most likely say about the cautionary tale described in Text 2?",
+    "choices": [
+      "It understates how much evidence Wegener had gathered in support of his proposal.",
+      "It correctly identifies seafloor data as the first evidence that continents had moved.",
+      "It ignores that geologists had a legitimate reason to doubt Wegener's proposal.",
+      "It exaggerates how long most geologists resisted the idea of continental drift."
+    ],
+    "answer": "C",
+    "expl": "Text 1 says the resistance \"was not unreasonable\" because no mechanism was known; the tale casts it as mere stubbornness. The 'understates evidence' choice fails: Text 2 itself calls the evidence \"compelling.\""
+  },
+  {
+    "id": "ctc-010",
+    "type": "Cross-Text Connections",
+    "sub": "named respondent",
+    "passage": "Text 1\nMitochondria, the structures that generate energy inside plant and animal cells, carry their own DNA and divide independently of the rest of the cell. In 1967 the biologist Lynn Margulis, then publishing as Lynn Sagan, argued that mitochondria and chloroplasts descend from free-living bacteria that were engulfed by ancestral cells and came to live inside them permanently.\nText 2\nMany biologists of the 1960s doubted Margulis's proposal. Prevailing opinion held that cell structures arose gradually through mutations within a single lineage, and the notion that complex cells were partnerships of once-separate organisms struck many reviewers as speculative. Her paper was reportedly rejected by numerous journals before it was finally published.",
+    "prompt": "Based on the texts, how would the biologists described in Text 2 most likely have responded to Margulis's argument in Text 1?",
+    "choices": [
+      "They would have welcomed it as confirmation of their view that cell structures arose through gradual mutation.",
+      "They would have accepted it for chloroplasts but rejected it for mitochondria, which divide independently.",
+      "They would have found it speculative, favoring gradual change within a single lineage.",
+      "They would have rejected it on the grounds that mitochondria do not actually contain their own DNA."
+    ],
+    "answer": "C",
+    "expl": "Text 2 says the biologists found the idea \"speculative\" and favored gradual change within a lineage. The DNA choice cites a fact from Text 1 that Text 2 never says they disputed."
+  },
+  {
+    "id": "ctc-011",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nIn the 1940s the zoologist Karl von Frisch showed that a honeybee returning from a rich food source performs a \"waggle dance\" whose angle and duration encode the direction and distance of the food. Other bees, he argued, read this information and use it to fly directly to the site, a striking case of symbolic communication in an insect.\nText 2\nNo one now doubts that the waggle dance encodes direction and distance; researchers have even decoded dances to map where colonies forage. But studies tracking individual bees find that many bees that follow a dance do not fly to the advertised location. Experienced foragers often return to sites they remember, treating the dance mainly as a signal that food is available somewhere.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to von Frisch's claim about how other bees use the dance?",
+    "choices": [
+      "By disputing his finding that the dance's angle and duration correspond to the location of food",
+      "By arguing that bees locate food mainly by following the dancing bee during its next flight",
+      "By agreeing that bees that follow a dance reliably fly directly to the site it advertises",
+      "By suggesting that he overstated how often bees use the location information in the dance"
+    ],
+    "answer": "D",
+    "expl": "Text 2 accepts the encoding (\"no one now doubts\") but says many followers ignore the location. The 'disputing his finding' choice targets the part Text 2 explicitly accepts."
+  },
+  {
+    "id": "ctc-012",
+    "type": "Cross-Text Connections",
+    "sub": "respond to finding",
+    "passage": "Text 1\nIt is often claimed that electric lighting and screens have robbed modern people of sleep and that our ancestors slept far longer. To test this, researchers fitted members of three small-scale societies without electricity, in Tanzania, Namibia, and Bolivia, with activity monitors. Participants averaged between about 5.7 and 7.1 hours of sleep per night, no more than many people in industrialized countries.\nText 2\nThe finding that people without electricity do not sleep unusually long is a useful corrective. Yet it does not show that modern sleep is problem-free. In those societies, sleep tracked the nightly fall in temperature and occurred at consistent times, whereas many people in industrialized nations keep irregular schedules that shift between weekdays and weekends. The amount of sleep may be similar; its regularity is not.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the findings in Text 1?",
+    "choices": [
+      "By questioning whether activity monitors can accurately measure how long people in the three societies slept",
+      "By arguing that people in industrialized countries actually sleep longer than the findings suggest",
+      "By concluding that the findings show that electric lighting has no effect on people's sleep",
+      "By accepting that the findings refute one assumption while noting that they leave another concern open"
+    ],
+    "answer": "D",
+    "expl": "Text 2 calls the duration finding \"a useful corrective\" but shifts to regularity, which the study did not address. The 'no effect' choice overstates; Text 2 argues the opposite about schedules."
+  },
+  {
+    "id": "ctc-013",
+    "type": "Cross-Text Connections",
+    "sub": "difference in views",
+    "passage": "Text 1\nA 1993 study reported that college students who listened to a Mozart sonata for ten minutes briefly scored higher on a spatial reasoning task than students who sat in silence. Popular accounts quickly turned this modest, short-lived effect into the claim that classical music makes children smarter, and products marketing Mozart recordings for infants soon appeared. The original finding was far narrower than the craze it inspired.\nText 2\nLater research suggested that the brief boost was not specific to Mozart at all. Listeners who heard upbeat music they enjoyed, or even an engaging recorded story, performed similarly well, while those who heard slow, somber music did not. What improves performance, these studies indicate, is a temporary rise in alertness and mood, not exposure to classical compositions.",
+    "prompt": "Which choice best describes a difference in how the authors of Text 1 and Text 2 view the boost in performance reported in the 1993 study?",
+    "choices": [
+      "Text 1 regards the boost as long-lasting, whereas Text 2 regards it as brief and temporary.",
+      "Text 1 suggests the boost was fabricated, whereas Text 2 accepts that it was a real effect.",
+      "Text 1 objects to how the boost was exaggerated, whereas Text 2 doubts that Mozart's music caused it.",
+      "Text 1 claims the boost occurs mainly in infants, whereas Text 2 claims that it occurs only in college-age adults."
+    ],
+    "answer": "C",
+    "expl": "Text 1's complaint is about the craze, not the cause; Text 2 attributes the effect to arousal and mood rather than Mozart. The 'long-lasting' choice contradicts Text 1's \"short-lived.\""
+  },
+  {
+    "id": "ctc-014",
+    "type": "Cross-Text Connections",
+    "sub": "named respondent",
+    "passage": "Text 1\nIn his 2005 book *Collapse*, geographer Jared Diamond presented Rapa Nui (Easter Island) as a case of self-inflicted ecological disaster. The islanders, he argued, cut down the island's palm forests, partly to move their massive stone statues, and the resulting loss of resources led to warfare and a sharp population decline well before Europeans arrived.\nText 2\nArchaeologists Terry Hunt and Carl Lipo agree that Rapa Nui's forests disappeared, but they question the rest of the story. They argue that rats introduced by the first Polynesian settlers ate palm seeds and contributed heavily to deforestation, and that the island's population remained comparatively stable until contact with Europeans brought disease and slave raids.",
+    "prompt": "Based on the texts, how would Hunt and Lipo most likely respond to Diamond's account in Text 1?",
+    "choices": [
+      "By accepting that deforestation occurred while disputing its main cause and its effect on the population",
+      "By rejecting the claim that Rapa Nui was ever covered by forests before the arrival of Polynesian settlers",
+      "By agreeing that the population fell sharply before European contact but attributing the decline to rats",
+      "By arguing that the islanders cleared the forests mainly to build boats rather than to move statues"
+    ],
+    "answer": "A",
+    "expl": "Hunt and Lipo accept the forest loss but blame rats and deny a pre-contact collapse. The 'agreeing that the population fell' choice contradicts their claim that it stayed stable until Europeans came."
+  },
+  {
+    "id": "ctc-015",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nAncient Roman concrete contains small white chunks of lime that were long dismissed as signs of careless mixing. A team of materials scientists recently proposed that the chunks are deliberate. Produced by mixing with quicklime at high temperatures, they act as reservoirs of calcium: when water seeps into a crack, it dissolves some lime, which recrystallizes and seals the crack, possibly explaining why some Roman structures have lasted two thousand years.\nText 2\nSelf-healing may help explain the durability of some Roman structures, but survivors are a biased sample. We see the harbors and domes that endured, not the many Roman buildings that crumbled and were cleared away. Before attributing longevity to a special ingredient, researchers would need to show that surviving structures contain more lime chunks than those that failed.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the explanation proposed in Text 1?",
+    "choices": [
+      "By allowing that the mechanism may matter while saying the evidence cannot yet establish its importance",
+      "By contending that the lime chunks resulted from careless mixing rather than from a deliberate technique",
+      "By arguing that Roman structures were no more durable than structures built with modern concrete",
+      "By claiming that surviving Roman structures contain fewer lime chunks than the structures that failed"
+    ],
+    "answer": "A",
+    "expl": "Text 2 grants the mechanism \"may help\" but says survivorship bias means its importance is unproven. The 'fewer lime chunks' choice treats as a finding what Text 2 says has not yet been tested."
+  },
+  {
+    "id": "ctc-016",
+    "type": "Cross-Text Connections",
+    "sub": "respond to underlined phrase",
+    "passage": "Text 1\nEditors and reviewers often praise a translated novel by saying that it reads as though it had been written in English. On this view, a translator's goal is to [[disappear behind the text]], producing prose so smooth that readers forget they are reading a translation at all.\nText 2\nIn *The Translator's Invisibility* (1995), translation scholar Lawrence Venuti criticized the expectation that translations read fluently. Such fluency, he argued, erases the linguistic and cultural differences of the original and hides the translator's labor. He favored \"foreignizing\" approaches that preserve some of the source text's strangeness, reminding readers that they are encountering a work from another culture.",
+    "prompt": "Based on the texts, how would Venuti most likely respond to the goal described by the underlined portion of Text 1?",
+    "choices": [
+      "He would endorse it, since he believed that translations should hide the evidence of the translator's labor.",
+      "He would call it admirable in principle but argue that translators rarely manage to achieve it in practice.",
+      "He would contend that translators should go further and rewrite foreign works to suit readers' expectations.",
+      "He would object that it conceals the differences between the original work and its new readers' culture."
+    ],
+    "answer": "D",
+    "expl": "Venuti says fluency \"erases the linguistic and cultural differences of the original.\" The 'endorse' choice reverses him: he criticized hiding the translator's labor."
+  },
+  {
+    "id": "ctc-017",
+    "type": "Cross-Text Connections",
+    "sub": "agreement",
+    "passage": "Text 1\nNew Caledonian crows fashion hooked sticks and cut stepped tools from leaves to extract insects from crevices. Different crow populations on the island make distinctively shaped leaf tools, a pattern that some researchers interpret as evidence of traditions passed from one generation to the next.\nText 2\nYoung New Caledonian crows raised in captivity without ever seeing an adult use a tool nonetheless began probing crevices with sticks on their own, suggesting that a basic tendency to use tools is inherited. Still, the hand-raised birds' tools were crude, and researchers suspect that watching skilled adults helps wild juveniles refine their techniques.",
+    "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+    "choices": [
+      "New Caledonian crows' tool use is entirely inherited rather than learned.",
+      "Young crows may refine their tool-making partly by learning from other crows.",
+      "Regional differences in leaf tools prove that crows transmit culture.",
+      "Crows raised in captivity make tools as skillfully as wild crows do."
+    ],
+    "answer": "B",
+    "expl": "Text 1 raises generational traditions; Text 2 says watching adults helps juveniles refine tools. The 'prove' choice overstates Text 1 (\"some researchers interpret\") and Text 2 never mentions regional differences."
+  },
+  {
+    "id": "ctc-018",
+    "type": "Cross-Text Connections",
+    "sub": "difference in views",
+    "passage": "Text 1\nIn experiments at the Western Electric Hawthorne Works near Chicago in the 1920s, researchers changed lighting levels and found that workers' productivity seemed to rise no matter what change was made. The lesson drawn, that people alter their behavior simply because they know they are being observed, became known as the \"Hawthorne effect\" and remains a standard caution in research design.\nText 2\nWhen economists located and reanalyzed surviving data from the lighting experiments, they found little evidence of the dramatic pattern described in textbooks. They did not conclude that observation never changes behavior; other studies have documented such effects. Their point was that the famous Hawthorne experiments are a weak foundation for the idea named after them.",
+    "prompt": "Which choice best describes a difference in how the authors of Text 1 and Text 2 view the Hawthorne lighting experiments?",
+    "choices": [
+      "Text 1 says the experiments showed that observation changes behavior, whereas Text 2 says the data do not clearly show this.",
+      "Text 1 doubts that observation influences behavior, whereas Text 2 maintains that observation does influence it.",
+      "Text 1 regards the experiments as poorly designed, whereas Text 2 regards them as carefully designed.",
+      "Text 1 treats the effect as a useful caution, whereas Text 2 says researchers can safely disregard the possibility of such effects."
+    ],
+    "answer": "A",
+    "expl": "The disagreement is about what these particular experiments showed. The 'safely disregard' choice is the overstatement trap: Text 2 says observation effects are documented elsewhere."
+  },
+  {
+    "id": "ctc-019",
+    "type": "Cross-Text Connections",
+    "sub": "respond to finding",
+    "passage": "Text 1\nIn a well-known field experiment at a grocery store, shoppers who encountered a display of 24 varieties of jam were more likely to stop and look than those who saw only 6 varieties, but far less likely to buy. The researchers concluded that an abundance of options can overwhelm people, a phenomenon now called \"choice overload.\"\nText 2\nA later analysis combining dozens of experiments on choice overload found that, on average, offering more options had virtually no effect on people's decisions. But the average concealed considerable variation. In some conditions, such as when choosers had no clear preferences or the options were hard to compare, large assortments did discourage choosing; in others, they helped.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the researchers' conclusion in Text 1?",
+    "choices": [
+      "By rejecting the conclusion because the combined evidence shows that more options never affect decisions",
+      "By suggesting that choice overload arises under particular conditions rather than as a general rule",
+      "By arguing that large assortments typically make it easier for people to reach a decision",
+      "By questioning whether shoppers were more likely to stop at the larger display of jams"
+    ],
+    "answer": "B",
+    "expl": "Text 2 says the near-zero average hides conditions where overload does occur. The 'never affect' choice misreads an average of zero as no effect anywhere."
+  },
+  {
+    "id": "ctc-020",
+    "type": "Cross-Text Connections",
+    "sub": "text 1 on text 2",
+    "passage": "Text 1\nIn 2020 radio telescopes detected a brief, intense burst from a magnetar, a highly magnetized neutron star, within our own galaxy. Because the burst resembled fast radio bursts (FRBs), the millisecond-long radio flashes astronomers had been detecting from distant galaxies since 2007, many researchers concluded that magnetars produce at least some FRBs. Whether they account for all FRBs remains unknown.\nText 2\nThe 2020 detection settled the mystery of fast radio bursts: they come from magnetars. Astronomers can now turn from asking what produces these signals to using them as tools, for instance to measure the thin gas scattered between galaxies.",
+    "prompt": "Based on the texts, what would the author of Text 1 most likely say about the claim in Text 2 that the 2020 detection settled the mystery of fast radio bursts?",
+    "choices": [
+      "It is mistaken, since the 2020 burst did not resemble the bursts detected from distant galaxies.",
+      "It is reasonable, since the 2020 burst was detected within our own galaxy rather than a distant one.",
+      "It is premature, since fast radio bursts have not yet been used to study gas between galaxies.",
+      "It overstates the evidence, since magnetars have not been shown to produce every known fast radio burst."
+    ],
+    "answer": "D",
+    "expl": "Text 1 supports magnetars as the source of \"at least some\" FRBs and calls the rest unknown. The 'did not resemble' choice contradicts Text 1, which says the burst did resemble FRBs."
+  },
+  {
+    "id": "ctc-021",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nAs the oceans absorb carbon dioxide from the atmosphere, seawater becomes more acidic and the concentration of carbonate ions declines. Because corals draw on carbonate to build their skeletons, many marine scientists warn that continued acidification will make it increasingly difficult for reefs to grow, threatening ecosystems that support roughly a quarter of all marine species.\nText 2\nSome corals are less passive than such warnings imply. Experiments show that certain species can raise the pH of the fluid beneath their tissue where skeleton forms, maintaining growth even in acidified water. This control is not free, however: it consumes energy that corals might otherwise spend repairing tissue or resisting heat stress, so its protective value may shrink as the oceans also warm.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the warning in Text 1?",
+    "choices": [
+      "By dismissing it on the grounds that many coral species can fully offset the effects of acidification on their skeletal growth",
+      "By arguing that warming, rather than acidification, is the only real threat facing coral reefs today",
+      "By questioning whether seawater actually becomes more acidic as it absorbs carbon dioxide",
+      "By suggesting that some corals can cope with acidification better than it implies, though perhaps not under added stress"
+    ],
+    "answer": "D",
+    "expl": "Text 2 says some species buffer acidification but at an energy cost that warming may make unaffordable. The 'fully offset' choice ignores that cost."
+  },
+  {
+    "id": "ctc-022",
+    "type": "Cross-Text Connections",
+    "sub": "respond to underlined phrase",
+    "passage": "Text 1\nPopular histories still sometimes call the centuries between the collapse of the Western Roman Empire in 476 and roughly the year 1000 the [[Dark Ages]], portraying them as an era when learning all but vanished from Europe and little of cultural value was produced.\nText 2\nHistorians of the early Middle Ages have largely abandoned that label. They point to monasteries that copied and preserved classical texts, the revival of scholarship at Charlemagne's court around 800, and intricately illuminated manuscripts such as the Book of Kells. Written records from the period are indeed scarcer than those from Rome, but a scarcity of sources is not the same as an absence of culture.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the characterization of the period conveyed by the underlined phrase in Text 1?",
+    "choices": [
+      "By agreeing that little of cultural value was produced but faulting the dates the label covers",
+      "By arguing that it mistakes a relative lack of surviving records for a genuine lack of cultural activity",
+      "By contending that the period actually produced more written records than ancient Rome did",
+      "By suggesting that the label fits Europe's royal courts but not its monasteries"
+    ],
+    "answer": "B",
+    "expl": "Text 2's last sentence is the response: scarce sources aren't absent culture. The 'more written records' choice reverses Text 2, which concedes records are scarcer."
+  },
+  {
+    "id": "ctc-023",
+    "type": "Cross-Text Connections",
+    "sub": "agreement",
+    "passage": "Text 1\nBrutalist buildings, with their massive forms of exposed concrete, are frequently ranked among the most disliked structures in cities, and many have been demolished. Yet their designers in the 1950s and 1960s often intended them as expressions of social optimism: affordable housing, universities, and civic centers built honestly from inexpensive materials. To judge these buildings only by how they look today is to ignore those ambitions.\nText 2\nThe recent enthusiasm for brutalism among photographers and online fans has done more to admire these buildings as striking images than to ask why residents often found them hard to live in. Poor maintenance and stained concrete explain part of their reputation, but so do windswept plazas and confusing walkways that were features of the original designs.",
+    "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+    "choices": [
+      "Flaws in their original designs are the main reason residents disliked brutalist buildings.",
+      "Brutalist buildings deserve the popularity they have recently gained among photographers and fans.",
+      "The architects of brutalist buildings meant them to serve the public affordably.",
+      "Assessing brutalist buildings mainly by their appearance leaves out important considerations."
+    ],
+    "answer": "D",
+    "expl": "Text 1 says appearance ignores the designers' ambitions; Text 2 says admiring them as images ignores livability. The 'architects meant them to serve the public' choice comes only from Text 1."
+  },
+  {
+    "id": "ctc-024",
+    "type": "Cross-Text Connections",
+    "sub": "text 1 on text 2",
+    "passage": "Text 1\nEvery documentary involves choices: where to point the camera, which moments to keep, and how to order them. Each choice shapes what viewers understand. Acknowledging this does not mean that documentaries are fiction; it means that their truthfulness depends on how fairly filmmakers make choices that cannot be avoided.\nText 2\nSome filmmakers in the \"observational\" tradition have tried to minimize their own influence: no narration, no interviews, no music, only events recorded as they unfold. By removing the filmmaker's voice, such films aim to let viewers judge for themselves, free from the director's interpretation.",
+    "prompt": "Based on the texts, what would the author of Text 1 most likely say about the aim of the films described in Text 2?",
+    "choices": [
+      "The films still reflect interpretation, since filming and editing require unavoidable choices.",
+      "The films should be considered fiction, since they leave out narration and interviews.",
+      "The films succeed in giving viewers an unshaped record of events as they unfold.",
+      "The films would be more truthful if they restored the narration, interviews, and music they leave out."
+    ],
+    "answer": "A",
+    "expl": "Text 1 says choices about framing and editing are unavoidable, so no film escapes interpretation. The 'fiction' choice contradicts Text 1, which says choices don't make documentaries fiction."
+  },
+  {
+    "id": "ctc-025",
+    "type": "Cross-Text Connections",
+    "sub": "named respondent",
+    "passage": "Text 1\nTardigrades, microscopic animals often called water bears, can survive extreme dehydration by entering a state called cryptobiosis, in which their metabolism nearly stops. In this state they have withstood temperatures near absolute zero, intense radiation, and even exposure to the vacuum of space, leading some writers to describe them as nearly indestructible.\nText 2\nBiologists who study tardigrades point out that these feats apply mainly to the dried, dormant state, which the animals enter only under particular conditions. Active tardigrades are far more fragile: in one laboratory study, many active water bears died after a day in water at about 37 degrees Celsius, roughly human body temperature.",
+    "prompt": "Based on the texts, how would the biologists in Text 2 most likely respond to the description of tardigrades as nearly indestructible?",
+    "choices": [
+      "They would reject it because tardigrades have never survived exposure to space.",
+      "They would endorse it, since even active tardigrades survive warm water for days.",
+      "They would argue that cryptobiosis makes tardigrades more vulnerable to radiation.",
+      "They would say it applies, if at all, mainly to dormant tardigrades."
+    ],
+    "answer": "D",
+    "expl": "The biologists restrict the feats to the \"dried, dormant state\" and call active animals fragile. The 'never survived space' choice disputes a fact Text 2 never questions."
+  },
+  {
+    "id": "ctc-026",
+    "type": "Cross-Text Connections",
+    "sub": "respond to finding",
+    "passage": "Text 1\nA survey of coastal wetlands found that mangrove forests store several times more carbon per hectare than most tropical inland forests, much of it in waterlogged soils where decomposition is slow. The researchers concluded that protecting mangroves could be one of the most efficient ways to keep carbon out of the atmosphere.\nText 2\nThe soils beneath mangroves hold their carbon only as long as they stay waterlogged. When mangroves are cleared for shrimp ponds, the exposed soils release stored carbon for years afterward. Protection therefore matters even more than carbon totals alone imply: losing a mangrove forest means losing not just its trees but centuries of accumulated soil carbon.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the researchers' conclusion in Text 1?",
+    "choices": [
+      "By cautioning that mangroves store less carbon in their soils than the survey reported",
+      "By suggesting that the case for protection is, if anything, stronger than the conclusion states",
+      "By arguing that shrimp ponds built on cleared land can store nearly as much carbon as intact mangrove forests",
+      "By questioning whether waterlogged soils actually slow the decomposition of plant material"
+    ],
+    "answer": "B",
+    "expl": "Text 2 adds that clearing releases soil carbon for years, so protection \"matters even more.\" It extends rather than qualifies the survey; the 'store less carbon' choice invents a dispute."
+  },
+  {
+    "id": "ctc-027",
+    "type": "Cross-Text Connections",
+    "sub": "difference in views",
+    "passage": "Text 1\nWithin weeks of Martin Luther's 1517 challenge to the sale of indulgences, printed copies of his arguments were circulating across the German lands, and in the following years printers turned out hundreds of thousands of copies of his pamphlets. Without the printing press, which spread his ideas faster than authorities could suppress them, the Reformation might have remained a local dispute.\nText 2\nPrinting undeniably amplified Luther's message. But earlier reformers such as Jan Hus had spread similar criticisms of the Church without print, and Luther's movement survived largely because German princes, for their own political reasons, protected him. Print was a powerful tool; the decisive factor was whether rulers chose to shield reformers rather than suppress them.",
+    "prompt": "Which choice best describes a difference in how the authors of Text 1 and Text 2 view the role of the printing press in the Reformation?",
+    "choices": [
+      "Text 1 argues that printing mainly helped authorities suppress Luther, whereas Text 2 argues that it mainly helped Luther.",
+      "Text 1 considers printing of little importance, whereas Text 2 considers it the decisive factor in Luther's success.",
+      "Text 1 sees printing as essential to the Reformation, whereas Text 2 sees rulers' protection as more decisive than print.",
+      "Text 1 credits printing with spreading Hus's ideas, whereas Text 2 says Hus spread his ideas without it."
+    ],
+    "answer": "C",
+    "expl": "Text 1: without print, perhaps only a local dispute. Text 2: print mattered, but princes' protection was \"decisive.\" The 'little importance' choice reverses the two texts."
+  },
+  {
+    "id": "ctc-028",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nThe placebo effect has traditionally been thought to depend on deception: patients improve because they believe they are receiving real medicine. If that is so, placebos could never be used ethically in ordinary medical practice, since doctors would have to mislead their patients in order to prescribe them.\nText 2\nIn several trials, patients with chronic conditions such as irritable bowel syndrome were given pills openly described as containing no active ingredient, along with an explanation that placebos can trigger the body's own responses. Many reported meaningful relief compared with patients given no pills. The benefits appeared mostly in self-reported symptoms such as pain and discomfort, however, rather than in measurable signs of disease.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the assumption about the placebo effect described in Text 1?",
+    "choices": [
+      "By citing evidence that placebos can ease some symptoms without deception, though in limited ways",
+      "By arguing that placebos can cure underlying disease even when patients know that the pills are inactive",
+      "By agreeing that placebos benefit patients only when the patients are misled about what they are taking",
+      "By claiming that prescribing placebos openly is unethical because patients are told the pills are inactive"
+    ],
+    "answer": "A",
+    "expl": "Open-label trials show relief without deception, but mainly in self-reported symptoms. The 'cure underlying disease' choice ignores that limit."
+  },
+  {
+    "id": "ctc-029",
+    "type": "Cross-Text Connections",
+    "sub": "named respondent",
+    "passage": "Text 1\nLinguistic relativity, the idea that the language one speaks shapes how one thinks, was once associated with sweeping claims, such as the assertion that speakers of languages lacking certain words cannot grasp the corresponding concepts. Most cognitive scientists now consider such strong versions untenable: people readily perceive distinctions that their languages do not name.\nText 2\nResearchers have found that Russian speakers, whose language requires different words for lighter blues (goluboy) and darker blues (siniy), distinguish shades across that boundary slightly faster than English speakers do. Strikingly, the advantage vanished when participants performed a simultaneous verbal task, suggesting that language can influence perception in real time, though only modestly.",
+    "prompt": "Based on the texts, how would the researchers in Text 2 most likely respond to the view of cognitive scientists described in Text 1?",
+    "choices": [
+      "They would argue that English speakers cannot perceive the difference between lighter and darker shades of blue.",
+      "They would reject the view on the grounds that the language people speak determines which colors they can see.",
+      "They would agree with the view and add that language has no measurable effect on how people perceive color.",
+      "They would accept that strong versions are untenable but hold that language can subtly affect perception."
+    ],
+    "answer": "D",
+    "expl": "English speakers still distinguished the shades, only \"slightly\" slower, so the researchers' finding fits a weak, not strong, relativity. The 'no measurable effect' choice contradicts their result."
+  },
+  {
+    "id": "ctc-030",
+    "type": "Cross-Text Connections",
+    "sub": "agreement",
+    "passage": "Text 1\nOne hypothesis holds that dogs largely domesticated themselves. Wolves bold enough to scavenge near hunter-gatherer camps gained access to food scraps, and over many generations the less fearful animals passed on their tameness. In this view, humans did not set out to create dogs; they merely tolerated wolves that chose to live nearby.\nText 2\nOther researchers argue that human intention played a larger role. Hunter-gatherers may have captured wolf pups and raised them, keeping those that proved useful in hunting or as guards. Because dogs appear in the archaeological record more than 15,000 years ago, before the advent of farming, these researchers stress that domestication was the work of mobile foragers, not settled farmers.",
+    "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+    "choices": [
+      "Humans deliberately chose which wolves would produce the next generation.",
+      "Dogs were domesticated by people who lived by hunting and gathering.",
+      "Wolves near human camps became tame mainly because people trained them.",
+      "Dog domestication began soon after people started to farm and settle."
+    ],
+    "answer": "B",
+    "expl": "Text 1 places scavenging wolves near hunter-gatherer camps; Text 2 credits mobile foragers. Deliberate selection is Text 2's view only."
+  },
+  {
+    "id": "ctc-031",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nListeners sometimes imagine that jazz improvisation is creation from nothing, with musicians inventing melodies on the spot, unconstrained by rules. In fact, improvisers draw on an enormous stock of learned phrases, chord patterns, and stylistic conventions absorbed through years of practice and listening.\nText 2\nSome critics take this observation too far, concluding that improvisation is merely the recombination of memorized licks. Yet recordings of the same musician playing the same tune on consecutive nights often reveal strikingly different solos. Learned material is the raw material; how it is selected, varied, and joined in response to the other players is genuinely new each time.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that improvisers draw on learned material?",
+    "choices": [
+      "By rejecting the claim, since skilled improvisers create their solos without relying on learned material",
+      "By arguing that musicians tend to repeat nearly identical solos when they play the same tune on different nights",
+      "By accepting the claim but denying that it means improvisation involves no genuine invention",
+      "By suggesting that learned phrases matter mainly for beginners rather than for experienced improvisers"
+    ],
+    "answer": "C",
+    "expl": "Text 2 calls learned material \"the raw material\" but says its use is \"genuinely new.\" The 'nearly identical solos' choice reverses Text 2's evidence."
+  },
+  {
+    "id": "ctc-032",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nSome museum directors argue that major \"universal\" museums, which display objects from many cultures side by side, serve humanity as a whole. A visitor can compare artifacts across civilizations in a single afternoon, an experience that would be impossible if each object were returned to its place of origin.\nText 2\nThe comparative experience these museums offer is real, but it is not evenly available. Many people from the communities whose heritage fills these galleries face travel costs and visa requirements that make a visit difficult, and some of the objects were removed through conquest. A museum that claims to serve humanity as a whole must reckon with whose access it actually serves.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?",
+    "choices": [
+      "By arguing that comparing artifacts from many different civilizations offers visitors little educational value",
+      "By granting that such museums offer a real benefit while questioning who actually has access to it",
+      "By claiming that every object in universal museums was acquired through conquest of its place of origin",
+      "By proposing that universal museums lower their ticket prices for visitors traveling from other countries"
+    ],
+    "answer": "B",
+    "expl": "Text 2 grants the experience \"is real\" but says access is uneven. The 'every object' choice overstates Text 2's \"some of the objects.\""
+  },
+  {
+    "id": "ctc-033",
+    "type": "Cross-Text Connections",
+    "sub": "respond to finding",
+    "passage": "Text 1\nA survey of app-based delivery drivers found that most valued the ability to set their own hours more highly than they valued a guaranteed hourly wage. The researchers concluded that flexibility is the chief attraction of gig work and that efforts to reclassify drivers as employees with fixed shifts could leave many of them worse off.\nText 2\nRespondents' preference for flexibility is genuine and deserves to be taken seriously. But the survey framed the matter as a choice between flexibility and a guaranteed wage. Drivers were not asked whether they would want both, a combination that some proposed labor rules attempt to provide, so the results cannot show that drivers would oppose such rules.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the researchers' conclusion in Text 1?",
+    "choices": [
+      "By questioning whether delivery drivers actually value flexibility as highly as the survey indicates",
+      "By asserting that most delivery drivers would prefer fixed shifts to the ability to set their own hours",
+      "By arguing that labor rules cannot realistically provide drivers with both flexible hours and a guaranteed hourly wage",
+      "By accepting the finding about drivers' preferences but faulting the survey's support for the policy conclusion"
+    ],
+    "answer": "D",
+    "expl": "Text 2 calls the preference \"genuine\" but faults the either-or framing. The 'cannot provide both' choice reverses Text 2, which says some proposed rules try to provide both."
+  },
+  {
+    "id": "ctc-034",
+    "type": "Cross-Text Connections",
+    "sub": "agreement",
+    "passage": "Text 1\nCritics of electric vehicles often note that building one, mostly because of its battery, generates substantially more greenhouse gas emissions than building a gasoline car does. This is true, but it is only part of the story: over a typical lifetime of driving, an electric car's lower operating emissions more than make up for that initial deficit in most countries.\nText 2\nHow quickly an electric car repays the extra emissions from manufacturing its battery depends heavily on how the electricity that charges it is generated. Where grids rely mostly on coal, the payoff can take many years; where they rely on hydropower, wind, or solar, it comes much sooner. Evaluating electric vehicles therefore requires attention to local energy sources, not just to the cars themselves.",
+    "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+    "choices": [
+      "In most countries, electric cars produce lower lifetime emissions than gasoline cars.",
+      "Electric cars produce no operating emissions where grids rely on renewable energy.",
+      "Building an electric car generates more emissions than building a gasoline car.",
+      "Critics have exaggerated the emissions caused by manufacturing electric car batteries."
+    ],
+    "answer": "C",
+    "expl": "Text 1 states the manufacturing gap outright; Text 2's \"extra emissions\" that an electric car must repay presuppose it. The 'most countries' claim is Text 1's alone."
+  },
+  {
+    "id": "ctc-035",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nRed markings on the walls of three caves in Spain, including a hand stencil and a ladder-like pattern, were dated in 2018 to more than 64,000 years ago, at least 20,000 years before modern humans are known to have reached Europe. If the dates are correct, the markings were made by Neanderthals, overturning the long-standing view that symbolic expression was unique to our species.\nText 2\nSome archaeologists have questioned the dates, arguing that the method used, which measures mineral crusts that formed over the paintings, can yield ages that are too old under certain conditions. Yet even skeptics acknowledge that other finds, such as pierced and pigmented shells, make Neanderthal symbolic behavior increasingly plausible. The dispute is less about whether Neanderthals could make art than about whether these particular markings prove it.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that the markings overturn a long-standing view?",
+    "choices": [
+      "By arguing that Neanderthals were not capable of the kind of symbolic expression found in cave art",
+      "By claiming that modern humans actually reached Europe earlier than 64,000 years ago",
+      "By suggesting that the conclusion may be right but that these markings may not prove it",
+      "By asserting that pierced shells can be dated more reliably than paintings on cave walls"
+    ],
+    "answer": "C",
+    "expl": "Text 2 doubts the dating but finds Neanderthal symbolism \"increasingly plausible\" on other grounds. The 'not capable' choice is the reject-entirely trap."
+  },
+  {
+    "id": "ctc-036",
+    "type": "Cross-Text Connections",
+    "sub": "respond to finding",
+    "passage": "Text 1\nIn a field experiment, ecologists installed streetlights in previously dark meadows and compared them with unlit sites. Over three years, the number of moth caterpillars beneath the lights fell by nearly half, apparently because adult moths drawn to the lamps laid fewer eggs nearby or were eaten by predators attracted to the light.\nText 2\nThe lights used in that experiment were standard white LEDs. In related studies, amber and red lamps, which emit little of the short-wavelength light that many insects find most attractive, drew far fewer moths. Protecting insects, then, need not mean eliminating outdoor lighting altogether; its color and intensity can be adjusted.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the findings in Text 1?",
+    "choices": [
+      "By suggesting that the harm it documents might be reduced by switching to a different kind of outdoor lighting",
+      "By disputing that installing streetlights reduced the number of caterpillars at the lit sites",
+      "By arguing that outdoor lights should be removed entirely from meadows and other natural areas",
+      "By proposing that predators, rather than the lights themselves, caused the decline in caterpillars"
+    ],
+    "answer": "A",
+    "expl": "Text 2 accepts the harm and proposes amber or red lamps. The 'removed entirely' choice contradicts Text 2's \"need not mean eliminating outdoor lighting.\""
+  },
+  {
+    "id": "ctc-037",
+    "type": "Cross-Text Connections",
+    "sub": "text 1 on text 2",
+    "passage": "Text 1\nThe term \"Silk Road\" was coined in 1877 by the German geographer Ferdinand von Richthofen. Historians now caution that the name misleads in two ways: there was no single road but a shifting web of routes, and silk was only one of many goods, along with horses, paper, spices, and ideas, that moved across Eurasia. Few merchants traveled more than a short segment.\nText 2\nFrom a museum exhibit: \"Follow a Silk Road caravan as it carries precious silk from the imperial capital at Chang'an all the way to Rome, braving deserts and mountains along the single great highway that linked East and West.\"",
+    "prompt": "Based on the texts, what would the author of Text 1 most likely say about the exhibit description in Text 2?",
+    "choices": [
+      "It presents the trade and its routes as more unified than they were.",
+      "It exaggerates the dangers that deserts and mountains posed to caravans.",
+      "It wrongly suggests that silk was carried across Eurasia at all.",
+      "It describes the route accurately but misleads about the cargo."
+    ],
+    "answer": "A",
+    "expl": "Text 1 rejects a \"single road,\" silk-only trade, and long-distance journeys, all features of the exhibit text. The 'route accurately' choice fails because Text 1 says the name misleads about both route and cargo."
+  },
+  {
+    "id": "ctc-038",
+    "type": "Cross-Text Connections",
+    "sub": "named respondent",
+    "passage": "Text 1\nIn a two-year pilot program, a city gave several hundred randomly selected low-income residents unconditional monthly payments. Compared with a control group, recipients were more likely to have found full-time work by the program's end. Supporters argued that the results refute the common objection that unconditional cash discourages people from working.\nText 2\nEconomists reviewing the pilot called its results encouraging but noted a limitation. Because only a few hundred people received payments, and only for two years, the program could not reveal how a permanent, citywide policy might affect wages, prices, or the choices of people who expected the payments to continue indefinitely.",
+    "prompt": "Based on the texts, how would the economists in Text 2 most likely respond to the supporters' argument in Text 1?",
+    "choices": [
+      "They would argue that the pilot's recipients were not actually more likely to have found full-time work.",
+      "They would caution that the pilot may not reveal the effects of a permanent, universal program.",
+      "They would contend that the pilot shows that unconditional payments clearly discourage employment.",
+      "They would suggest that the pilot's results apply only to higher-income residents of the city."
+    ],
+    "answer": "B",
+    "expl": "The economists call the results \"encouraging\" but limit them: small, temporary pilots can't reveal effects of a permanent universal policy. The 'not more likely' choice disputes data they accept."
+  },
+  {
+    "id": "ctc-039",
+    "type": "Cross-Text Connections",
+    "sub": "respond to finding",
+    "passage": "Text 1\nFungi that colonize tree roots can link neighboring trees in underground networks. Experiments in which researchers labeled carbon in one tree and later detected it in a neighbor have been widely interpreted as showing that trees share resources through these networks, with large \"mother trees\" nurturing their seedlings.\nText 2\nA review of field studies found that carbon does sometimes move between connected trees, but usually in small amounts, and that few studies ruled out other routes, such as movement through the soil rather than through fungal links. The reviewers did not deny that fungal networks exist; they argued that popular accounts of trees nurturing their offspring had outpaced the evidence.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the interpretation described in Text 1?",
+    "choices": [
+      "By denying that fungi form underground connections between the roots of neighboring trees in a forest",
+      "By arguing that carbon moves between trees in larger amounts than earlier experiments suggested",
+      "By granting that carbon can move between trees while doubting that trees nurture seedlings through fungi",
+      "By claiming that mother trees nurture their seedlings through the soil rather than through fungal links"
+    ],
+    "answer": "C",
+    "expl": "Text 2 accepts that carbon moves and that networks exist but says the nurturing story outran the evidence. The 'through the soil' choice twists an alternative route into an endorsement of nurturing."
+  },
+  {
+    "id": "ctc-040",
+    "type": "Cross-Text Connections",
+    "sub": "difference in views",
+    "passage": "Text 1\nPsychologist Angela Duckworth has argued that \"grit,\" passion and perseverance for long-term goals, predicts achievement, in some studies beyond what talent or IQ explains. Her research on cadets at West Point found that grit scores helped predict which cadets completed a demanding summer training program. Grit thus appears to be a distinct quality that schools might deliberately cultivate.\nText 2\nA large analysis combining many studies found that grit's relationship with performance was modest and that grit overlapped heavily with conscientiousness, a personality trait psychologists had studied for decades. The analysis suggested that grit may be less a new discovery than a new name for a familiar trait.",
+    "prompt": "Which choice best describes a difference in how the authors of Text 1 and Text 2 view grit?",
+    "choices": [
+      "Text 1 suggests that grit is mainly determined by IQ, whereas Text 2 suggests that it is mainly determined by a person's personality traits.",
+      "Text 1 doubts that grit can be cultivated in schools, whereas Text 2 argues that schools should try to cultivate it.",
+      "Text 1 claims that grit predicts military success only, whereas Text 2 claims that it predicts academic success only.",
+      "Text 1 presents grit as a distinct predictor of achievement, whereas Text 2 suggests it is largely a familiar trait under a new name."
+    ],
+    "answer": "D",
+    "expl": "Text 1 calls grit \"a distinct quality\"; Text 2 calls it \"a new name for a familiar trait\" with a modest link to performance. Text 1 says grit predicts achievement beyond IQ, so the IQ choice misreads it."
+  },
+  {
+    "id": "ctc-041",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nAbout 74,000 years ago, the Toba volcano on the Indonesian island of Sumatra erupted in one of the largest explosions of the past two million years. According to the Toba catastrophe hypothesis, the eruption triggered a \"volcanic winter\" so severe that early human populations crashed to a few thousand individuals.\nText 2\nExcavations in India have found similar stone tools both below and above the layer of ash from Toba, suggesting that people living there carried on much as before. Sediment cores from Lake Malawi in Africa likewise show no dramatic cooling after the eruption. Toba was enormous, but its effect on human populations appears to have been far less catastrophic than once proposed.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the hypothesis described in Text 1?",
+    "choices": [
+      "By arguing that the eruption occurred much more recently than 74,000 years ago",
+      "By claiming that ash from the Toba eruption never reached sites in India",
+      "By accepting that the eruption was massive but disputing that it devastated human populations",
+      "By agreeing that the eruption caused a population crash but arguing that it occurred only in Africa"
+    ],
+    "answer": "C",
+    "expl": "Text 2 calls Toba \"enormous\" but finds no sign of collapse in India or of severe cooling in Africa. The 'never reached India' choice contradicts the ash layer Text 2 describes."
+  },
+  {
+    "id": "ctc-042",
+    "type": "Cross-Text Connections",
+    "sub": "agreement",
+    "passage": "Text 1\nSince about 2012, rates of depression and anxiety among adolescents in several countries have risen sharply, during the same period in which smartphones and social media became nearly universal among teenagers. Some psychologists argue that this timing points to social media as a major cause and urge strict limits on adolescents' use.\nText 2\nFew researchers doubt that adolescent mental health has worsened in recent years. But studies tracking individual teenagers over time have generally found only small associations between social media use and later well-being, and coinciding trends, such as academic pressure and economic anxiety, complicate any single explanation. On this evidence, the causal case against social media remains unproven.",
+    "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+    "choices": [
+      "Social media use is a major cause of the decline in adolescents' mental health.",
+      "Rates of depression and anxiety among adolescents have risen noticeably in recent years.",
+      "Studies following individual teenagers show a strong link with social media use.",
+      "Strict limits on adolescents' use of social media are justified by current evidence."
+    ],
+    "answer": "B",
+    "expl": "Text 1 reports the rise; Text 2 says \"few researchers doubt\" it. The causal claim belongs to the psychologists in Text 1 and is what Text 2 calls unproven."
+  },
+  {
+    "id": "ctc-043",
+    "type": "Cross-Text Connections",
+    "sub": "respond to underlined phrase",
+    "passage": "Text 1\nThe cleaning of Michelangelo's Sistine Chapel ceiling, carried out in the 1980s, removed centuries of candle soot and layers of glue applied by earlier restorers. The vivid oranges, greens, and pinks that emerged astonished viewers accustomed to a somber, brownish ceiling. Supporters of the project argued that the cleaning had [[revealed Michelangelo's true palette]] at last.\nText 2\nCritics of the restoration, among them the art historian James Beck, did not deny that grime had darkened the ceiling. Their concern was that the cleaning had also removed a final layer of glazes that Michelangelo himself added after the plaster dried, which would have softened and shaded the colors. If so, the bright ceiling visible today reflects not the artist's finished work but an earlier stage of it.",
+    "prompt": "Based on the texts, how would the critics in Text 2 most likely respond to the underlined claim in Text 1?",
+    "choices": [
+      "They would argue that it may have exposed colors Michelangelo meant to modify, not the ceiling as he finished it.",
+      "They would dispute that centuries of candle soot and glue had darkened the ceiling before the cleaning began.",
+      "They would contend that Michelangelo originally painted the entire ceiling in the somber, brownish colors viewers knew.",
+      "They would agree, since removing grime from a painting necessarily restores the appearance its artist intended."
+    ],
+    "answer": "A",
+    "expl": "The critics accept the grime but say the artist's own final glazes were lost, so the bright colors show an unfinished stage. The 'somber, brownish' choice overstates them: glazes \"softened and shaded,\" not replaced, the colors."
+  },
+  {
+    "id": "ctc-044",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nResearchers recording great tits in several European cities found that urban birds sang at higher minimum pitches than birds in nearby forests. Because traffic noise is concentrated at low frequencies, the researchers proposed that city birds shift their songs upward so that they can be heard above the din.\nText 2\nHigher-pitched songs may indeed carry better through city noise, but the shift could carry a cost. In some songbird species, females prefer lower-pitched songs, which can signal a larger or healthier male. A song that is heard but found less attractive may not fully solve the problem that urban noise poses for birds.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the researchers' proposal in Text 1?",
+    "choices": [
+      "By rejecting it on the grounds that traffic noise is concentrated mainly at high frequencies",
+      "By arguing that urban birds actually sing at lower pitches in order to attract mates",
+      "By accepting that singing higher may help birds be heard but noting a possible drawback",
+      "By claiming that forest birds sing at higher pitches than birds living in cities"
+    ],
+    "answer": "C",
+    "expl": "Text 2 grants that higher songs \"carry better\" but notes they may be less attractive to females. The 'lower pitches' choice confuses Text 2's point about female preference with what city birds do."
+  },
+  {
+    "id": "ctc-045",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nThe discovery in China of *Sinosauropteryx*, a small predatory dinosaur preserved with a coat of simple filaments, was announced in 1996. Since then, dozens of feathered dinosaurs have been found, nearly all of them theropods, the group that includes birds. Feathers, it seems, evolved within the theropod lineage, long before any animal used them to fly.\nText 2\nFilament-like structures have also been reported in a few plant-eating dinosaurs only distantly related to theropods, and in pterosaurs. If these structures share an origin with feathers, simple feathers may have arisen much earlier, in a common ancestor of dinosaurs and pterosaurs, and later been lost in many lineages. Some paleontologists caution, however, that the structures may have evolved independently.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the conclusion in Text 1 about where feathers evolved?",
+    "choices": [
+      "By proposing that feathers may have arisen earlier, while conceding the evidence allows another reading",
+      "By arguing that *Sinosauropteryx* was preserved with scales rather than with simple feathers",
+      "By claiming that pterosaurs inherited their filament-like structures from early theropod dinosaurs",
+      "By concluding that feather-like structures evolved separately in each group of animals that had them"
+    ],
+    "answer": "A",
+    "expl": "Text 2 floats an earlier origin but notes the structures \"may have evolved independently.\" The 'evolved separately' choice presents that caveat, voiced by other paleontologists, as Text 2's conclusion."
+  },
+  {
+    "id": "ctc-046",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nSkeletal remains from several regions suggest that early farmers were often shorter and suffered more tooth decay and nutritional deficiencies than the hunter-gatherers who preceded them. A widely read 1987 essay drew on such evidence to call the adoption of agriculture \"the worst mistake in the history of the human race.\"\nText 2\nThe skeletal evidence is difficult to dispute: individual health often declined after farming began. But a farming community could feed many more people on the same land than a band of foragers could, and farming populations grew rapidly, eventually displacing or absorbing foragers. Whether agriculture was a \"mistake\" depends on whether one judges it by the well-being of individuals or by the success of the societies that adopted it.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the essay's characterization of agriculture in Text 1?",
+    "choices": [
+      "By accepting its evidence while suggesting that the verdict depends on the standard used",
+      "By rejecting the skeletal evidence that the health of early farmers declined after farming began",
+      "By arguing that individual health improved once farming populations grew",
+      "By agreeing that agriculture was a mistake because farming populations displaced foragers"
+    ],
+    "answer": "A",
+    "expl": "Text 2 calls the evidence \"difficult to dispute\" but says the verdict depends on judging individuals or societies. Displacement is offered as evidence of farming's success, not of a mistake."
+  },
+  {
+    "id": "ctc-047",
+    "type": "Cross-Text Connections",
+    "sub": "respond to claim",
+    "passage": "Text 1\nInca khipus, assemblages of knotted and colored cords, were long understood purely as accounting devices. In the early twentieth century, researchers showed that the knots encode numbers in a base-ten system, recording census figures and tribute. Because the Incas had no script of the familiar kind, khipus have often been cited as proof that a complex state could be run without writing.\nText 2\nSome researchers now suspect that khipus recorded more than numbers. Spanish chroniclers reported that khipu keepers could \"read\" histories and genealogies from the cords, and certain khipus vary in color, fiber, and knot direction in ways that numerical readings do not explain. If those features encoded words or names, the khipu may have been a form of writing after all.",
+    "prompt": "Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that khipus show that a complex state could be run without writing?",
+    "choices": [
+      "By denying that the knots on khipus encode numbers in a base-ten system",
+      "By arguing that the Incas used a familiar script alongside their khipus",
+      "By asserting that Spanish chroniclers misunderstood how khipus recorded tribute",
+      "By suggesting that the claim may rest on too narrow a view of what khipus recorded"
+    ],
+    "answer": "D",
+    "expl": "If khipus encoded words, the Inca state wasn't run without writing. Text 2 doesn't deny the numerical reading; it says some features go beyond it."
+  },
+  {
+    "id": "ctc-048",
+    "type": "Cross-Text Connections",
+    "sub": "agreement",
+    "passage": "Text 1\nCountries in which citizens are automatically registered as organ donors unless they opt out have far higher registration rates than countries in which citizens must opt in. Behavioral scientists cite this pattern as a powerful illustration of how default settings shape decisions: most people simply stay with whichever option requires no action.\nText 2\nRegistration rates, however, are not donation rates. Actual donations depend heavily on hospital infrastructure, trained coordinators, and whether families consent at the time of death. Spain, which leads the world in deceased donors per person, credits its success largely to a national coordination network rather than to its opt-out law alone.",
+    "prompt": "Based on the texts, both authors would most likely agree with which statement?",
+    "choices": [
+      "Spain's opt-out law is the main reason it leads the world in donations.",
+      "Opt-out systems are associated with higher rates of donor registration.",
+      "Hospital infrastructure matters more to donation rates than defaults do.",
+      "Most people actively choose to register as organ donors when asked."
+    ],
+    "answer": "B",
+    "expl": "Text 2's \"however\" concedes Text 1's registration point while denying it settles donation rates. The infrastructure claim comes only from Text 2."
+  },
+  {
+    "id": "ctc-049",
+    "type": "Cross-Text Connections",
+    "sub": "named respondent",
+    "passage": "Text 1\nIn his 2008 book *Outliers*, journalist Malcolm Gladwell popularized the \"10,000-hour rule,\" the idea that roughly 10,000 hours of practice is the key to world-class expertise in fields from music to software. Gladwell drew on research showing that the most accomplished violin students at a Berlin music academy had practiced, on average, about 10,000 hours by age twenty.\nText 2\nPsychologist K. Anders Ericsson, who led that violin study, later objected to how it had been popularized. The 10,000 figure, he noted, was an average, not a threshold; many of the top students had practiced considerably less. And what mattered was not simply accumulated hours but \"deliberate practice\": focused effort on specific weaknesses, typically guided by a teacher.",
+    "prompt": "Based on the texts, how would Ericsson most likely respond to the 10,000-hour rule as it is described in Text 1?",
+    "choices": [
+      "He would say it treats an average as a requirement and values amount of practice over kind.",
+      "He would reject it because his study found that practice had little to do with developing expertise.",
+      "He would endorse it but note that his findings applied only to students of the violin.",
+      "He would argue that top students practiced far more than 10,000 hours by age twenty."
+    ],
+    "answer": "A",
+    "expl": "Ericsson says the figure \"was an average, not a threshold\" and that deliberate practice, not raw hours, mattered. The 'little to do with expertise' choice is the reject-entirely trap."
+  },
+  {
+    "id": "ctc-050",
+    "type": "Cross-Text Connections",
+    "sub": "difference in views",
+    "passage": "Text 1\nStonehenge's main axis aligns with the sunrise at the summer solstice and the sunset at the winter solstice. This alignment suggests that the monument functioned above all as a calendar or observatory, allowing its builders to track the sun's yearly cycle with precision.\nText 2\nThe solstice alignment is not in doubt, but excavations suggest that Stonehenge's builders cared less about measuring time than about marking it ceremonially. Cremated human remains buried at the site indicate that it served as a cemetery for centuries, and animal bones at the nearby settlement of Durrington Walls point to large midwinter feasts. The alignment, on this view, framed rituals for the dead.",
+    "prompt": "Which choice best describes a difference in how the authors of Text 1 and Text 2 view Stonehenge's solstice alignment?",
+    "choices": [
+      "Text 1 doubts that the alignment was intentional, whereas Text 2 regards it as a deliberate choice by the monument's builders.",
+      "Text 1 treats the alignment as a means of tracking the sun, whereas Text 2 treats it as a setting for rituals for the dead.",
+      "Text 1 links the alignment only to the summer solstice, whereas Text 2 links it only to the winter solstice and its feasts.",
+      "Text 1 regards the alignment as evidence of feasting, whereas Text 2 regards it as evidence that the site was a cemetery."
+    ],
+    "answer": "B",
+    "expl": "Both accept the alignment; they differ on its purpose (calendar vs. ritual). Text 1 names both solstices, so the summer-only choice misreads it."
+  }
+]
